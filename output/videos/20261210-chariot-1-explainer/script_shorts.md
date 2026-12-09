@@ -1,10 +1,10 @@
 # script_shorts.md — Chariot-1 explainer (3 Shorts)
 
-- video_id: 20261210-chariot-1-explainer | Stage: SCRIPT | Author: scriptwriter | Draft: v3 (2026-12-09, SCRIPT revision 2 after fact_check.md round 2; see the changelog in script_long.md section 8 and the notes below)
+- video_id: 20261210-chariot-1-explainer | Stage: SCRIPT | Author: scriptwriter | Draft: v4 (SCRIPT update from owner's 10 Dec 2026 Hugging Face check; see the changelog in script_long.md section 8 and the notes below)
 - Format: 9:16, Hindi/Hinglish, 30–55 s each. Each Short is standalone and uses only claims already in script_long.md.
 - Same rules as script_long.md: `[Cn]` tags on every factual sentence; DEV claims voiced as company claims; read only "VO:" lines; pronunciation table in script_long.md section 1 applies.
 - Video-editor note: these can be cut from the long-form render where the lines match, or voiced fresh from these scripts. Durations below assume about 2.4 spoken words per second.
-- **PRODUCTION NOTE (Short 2):** the 0:33 "जानकारी नहीं मिली" line rests on cached Hugging Face evidence (as of 3 Dec 2026). Our server could not reach huggingface.co. Before recording, re-check huggingface.co/chariot-ai and chariot.in/news live, note the date, and update the VO and on-screen text if anything has changed.
+- Note (Short 2): the 0:33 Hugging Face status comes from the owner's live check on 10 Dec 2026, recorded in sources/hf_owner_check_20261210.md.
 
 ---
 
@@ -33,10 +33,10 @@ Sources on screen (last 2 s): "Sources: OpenAI Help Center · Petrov et al. 2023
 | 0:11–0:16 | VO: बनाने वाली company है Noida की Chariot Artificial Intelligence। [C2][C14] | "Chariot Artificial Intelligence · Noida" | Map pin |
 | 0:16–0:25 | VO: PIB के मुताबिक इसमें एक LLM है — करीब 11 billion parameters, पर हर token पर लगभग 4 billion active — और तीन sizes, phone से data centre तक। [C3] | "PIB के मुताबिक: ~11B · ~4B active · 3 sizes" | Model-size ladder |
 | 0:25–0:33 | VO: और एक text-to-speech model — PIB के मुताबिक English के साथ 10 Indian languages; company की website 11 बताती है। [C4] | "TTS: 10 (PIB) · 11 (company site)" | Language chips |
-| 0:33–0:43 | VO: क्या पता नहीं? हमारी research के समय तक, यानी दिसंबर 2026 की शुरुआत तक, हमें LLM के weights, API या licence की जानकारी नहीं मिली। Training data और GPUs भी नहीं बताए गए। [C9][C13] | "LLM weights/API/licence: नहीं मिले (research: दिसंबर 2026 की शुरुआत)" — replace with the live re-check date before recording | Checklist with question marks |
+| 0:33–0:43 | VO: क्या पता नहीं? 10 दिसंबर 2026 को Hugging Face पर Chariot-1 LLM के weights नहीं दिखे, और API या licence की जानकारी हमें नहीं मिली। Training data और GPUs भी नहीं बताए गए। [C9][HF-CHECK][C13] | "Hugging Face, 10 Dec 2026: LLM weights नहीं · API/licence: जानकारी नहीं मिली" | Checklist with question marks |
 | 0:43–0:50 | VO: Hype नहीं, sources। पूरा explainer channel पर। | "Full video: channel पर" | End card |
 
-Sources on screen (last 2 s): "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai)"
+Sources on screen (last 2 s): "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai, checked 10 Dec 2026)"
 
 ---
 
@@ -63,3 +63,4 @@ Sources on screen (last 2 s): "Sources: PIB release (26 Nov 2026) · Chariot blo
 - None of the Shorts mentions Gan AI, ThePrint per-company figures, or "ChatGPT rival" framing.
 - v2 changes: Short 1 hook retagged with C27/C28 and on-screen "Gap घट रहा है" changed to "कुछ models में gap कम हुआ". Short 2 retitled (no "सिर्फ़ जो पक्का है"), architecture attributed to PIB, date card changed to "PIB release", and "10 December तक" replaced with the research-period wording plus a re-check note. Short 3 now says "एक ही अक्षर" → "एक ही आवाज़", "1.7–2.1%" → "~1–5% (bits-per-byte)" as a company claim, and "समझदार नहीं" softened to "अपने-आप समझदार नहीं".
 - v3 changes: Short 2 0:43 "Hype नहीं, facts।" → "Hype नहीं, sources।" (fact_check O4). Short 3 0:30 card now names the baseline: "vs Gemma 4 / Sarvam-105B tokenizers" (fact_check O3).
+- v4 changes (owner evidence, sources/hf_owner_check_20261210.md): Short 2 0:33 VO and card now use the 10 Dec 2026 Hugging Face check date ("LLM weights नहीं · API/licence: जानकारी नहीं मिली"), tagged [C9][HF-CHECK]. The re-check note was removed. The sources card now says "Hugging Face (chariot-ai, checked 10 Dec 2026)". The header PRODUCTION NOTE was replaced with a one-line source note.

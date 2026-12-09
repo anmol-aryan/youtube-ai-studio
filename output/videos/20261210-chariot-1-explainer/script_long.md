@@ -1,6 +1,6 @@
 # script_long.md — Chariot-1 explainer (long-form)
 
-- video_id: 20261210-chariot-1-explainer | Stage: SCRIPT | Author: scriptwriter | Draft: v3 (2026-12-09, SCRIPT revision 2 after fact_check.md round 2; changelog at bottom)
+- video_id: 20261210-chariot-1-explainer | Stage: SCRIPT | Author: scriptwriter | Draft: v5 (SCRIPT update from owner's 10 Dec 2026 Hugging Face check; changelog at bottom)
 - Format: 16:9, Hindi/Hinglish, target runtime about 10:30 (9–11 min window)
 - Narration length: about 1,480 spoken words by hand count (claim tags, stage directions, on-screen text and the DEMO spec excluded). At about 145 words/min that is about 10:15 of voice, plus graphic pauses.
 - Working title (for SEO to refine): "Chariot-1: भारत का नया AI model असल में क्या है? हिंदी के tokens महँगे क्यों पड़ते हैं"
@@ -12,7 +12,7 @@
 - `[DEMO-TBD]` = token-count demo NOT run yet. No numbers are stated. Spec under Section 2, Tokens.
 - Voice producer: read only lines starting with "VO:". Strip all `[...]` tags, `(stage directions)` and headings before TTS.
 - Brief rules followed: 26 Nov 2026 is used only as the PIB release/announcement date, never as the launch date (company event page lists 25 Nov); TTS language counts always attributed (PIB 10 vs company 11), never settled; script counts: PIB and the company blog agree on 12 scripts, of which 10 Brahmic scripts share the phonetic mapping (no conflict); no Gan AI mention; no "ChatGPT rival" framing and no claim that it beats global models; no ThePrint per-company figures (aggregate only).
-- **PRODUCTION NOTE (must do before recording):** the "हमें जानकारी नहीं मिली" scorecard line (section 2, 7:15; on-screen 7:25; Short 2 0:33) rests on Hugging Face evidence from cached copies (org page 27 Nov, API 3 Dec 2026). Our server could not reach huggingface.co. Before recording, re-check https://huggingface.co/chariot-ai and https://chariot.in/news/ live, record the check date, and update the line and on-screen text if anything has changed (for example, LLM weights, API or licence now published).
+- Note: the Hugging Face status in the scorecard (section 2, 7:15; on-screen 7:25; Short 2 0:33) comes from the owner's live check on 10 Dec 2026, recorded in sources/hf_owner_check_20261210.md.
 
 ---
 
@@ -127,7 +127,7 @@ VO: अब numbers — और ध्यान रहे, ये सब company �
 VO: PIB release में company का दावा है कि IndicShift, Indian text पर, OpenAI के GPT tokenizer से "ढाई गुना तक कम" tokens लेता है। [C6]
 VO: Blog में दावा है — करीब 1.73 tokens प्रति शब्द, जबकि Gemma 4 पर 3.38 और Llama 3.1 पर 8.55। [C6]
 VO: ये tests company ने खुद चलाए; कोई independent जाँच हमें नहीं मिली। [C6]
-VO: जो पक्का है — IndicShift Apache 2.0 licence के साथ GitHub और Hugging Face पर open source है; और ये tokenizer है, पूरा model नहीं। [C7]
+VO: जो पक्का है — IndicShift Apache 2.0 licence के साथ GitHub और Hugging Face पर open source है; और IndicShift एक tokenizer है, पूरा model नहीं। [C7]
 VO: पर कम tokens का मतलब अपने-आप समझदार model नहीं। Company के मुताबिक, उसके अपने 1 billion parameter वाले test models में, अलग-अलग test sets पर, एक technical पैमाने — bits-per-byte — पर सुधार करीब 1 से 5 percent के बीच रहा। [C6]
 (Jargon gloss, optional if time allows: "bits-per-byte — मोटे तौर पर, model अगला text कितनी अच्छी तरह predict करता है; कम मतलब बेहतर।")
 VO: Training पर भी दो दावे हैं — "Nested Training" से 62 percent और "Mixture of Vocabularies" से 38 percent तेज़ training; दोनों पर कोई paper हमें नहीं मिला। [C8]
@@ -142,9 +142,10 @@ VO: Speech models company के platform पर sign-up से मिलते 
 ### [7:15–8:20] Scorecard: क्या पता है, क्या नहीं
 
 VO: तो scorecard। पता है — launch हुआ, sizes बताए गए, और tokenizer open है। [C1][C3][C7]
-VO: पता नहीं — Chariot-1 LLM के weights, public API, app या licence। हमारी research के समय तक (दिसंबर 2026 की शुरुआत) हमें इनकी जानकारी नहीं मिली; Hugging Face पर company के सिर्फ़ दो tokenizer दिखे। [C9]
-(PRODUCTION NOTE: re-check huggingface.co/chariot-ai and chariot.in/news live before recording, note the date, and update this line if anything changed. Our server could not reach huggingface.co; current evidence is cached as of 3 Dec 2026.)
-VO: इसका मतलब ये नहीं कि model closed है — बस public जानकारी हमें नहीं मिली। [C9]
+VO: पता नहीं — Chariot-1 LLM का public API, app या licence; इनकी जानकारी हमें नहीं मिली। [C9]
+VO: 10 दिसंबर 2026 को हमने Hugging Face check किया: वहाँ company के दो tokenizers और एक speech-recognition, यानी ASR, model दिखे, लेकिन Chariot-1 LLM के weights नहीं। [C9][HF-CHECK]
+(Note: Hugging Face status per owner's live check, sources/hf_owner_check_20261210.md.)
+VO: यानी 10 दिसंबर 2026 तक Chariot-1 LLM open-weight नहीं है। Company इसे आगे release करेगी या नहीं, इस पर company का कोई बयान हमें नहीं मिला — इसलिए हम इसे हमेशा के लिए "closed" भी नहीं कह रहे। [C9][HF-CHECK]
 VO: तुलना के लिए, 26 November को BharatGen ने Patram 1.5 नाम का 7 billion parameter का model निकाला, जिसके weights Hugging Face पर हैं। [C21]
 VO: Training data, GPUs, कुल compute — ये भी नहीं बताए गए। [C13]
 VO: तारीख पर भी फ़र्क है: company के event page पर 25 November लिखा है, PIB release 26 की है। [C1]
@@ -216,13 +217,13 @@ VO: Comment में बताइए — आप AI से किस भाष�
 | 5:30 | "12 scripts · mapping: 10 Brahmic scripts (company blog)" | C6 |
 | 5:40 | "COMPANY CLAIM: up to 2.5x fewer tokens vs OpenAI GPT tokenizer" | C6 |
 | 5:50 | "COMPANY CLAIM: 1.73 tokens/word · Gemma 4: 3.38 · Llama 3.1: 8.55" | C6 |
-| 6:05 | "Open source: Apache 2.0 · GitHub + Hugging Face · tokenizer only" | C7 |
+| 6:05 | "IndicShift: Apache 2.0 open source · GitHub + Hugging Face · tokenizer है, पूरा model नहीं" | C7 |
 | 6:15 | "कम tokens ≠ अपने-आप समझदार model" | framing (C6) |
 | 6:20 | "COMPANY CLAIM: ~1–5% सुधार vs Gemma 4 / Sarvam-105B tokenizers (bits-per-byte, 1B test models)" | C6 |
 | 6:28 | "COMPANY CLAIM: Nested Training 62% · MoV 38% तेज़ · paper नहीं मिला" | C8 |
 | 6:45 | "COMPANY CLAIM: Hindi CER 7.60% (ElevenLabs v3: 8.00%)" | C5 |
 | 6:58 | "Company-run test · automatic ASR से measured" | C5 |
-| 7:25 | "LLM weights / API / licence: नहीं मिले (हमारी research, दिसंबर 2026 की शुरुआत)" — replace with the live re-check date before recording (see production note) | C9 |
+| 7:25 | "Hugging Face (10 Dec 2026): 2 tokenizers + 1 ASR model (Chariot-1-ASR Realtime) · Chariot-1 LLM weights नहीं · LLM API / licence: जानकारी नहीं मिली" | C9, HF-CHECK |
 | 7:40 | "BharatGen Patram 1.5 (7B): open weights · 26 Nov 2026" | C21 |
 | 7:55 | "Event page: 25 Nov · PIB release: 26 Nov" | C1 |
 | 8:12 | "Plan, fact नहीं: ~70B model · long-term trillion" | C15 |
@@ -297,3 +298,15 @@ Not changed (fact_check "REC" items outside the required list, left for the Main
 6. O6, header: the brief-rules sentence is no longer split around the production note; the "no ChatGPT rival / no ThePrint per-company figures" clauses are back on the brief-rules line, and the production note stands alone. Draft label updated to v3.
 
 Still not changed (O5, skipped per Main Brain): Krishnan "launch का उद्घाटन", the exact "frontier speech research lab" quote, the MoE analogy caveat, "22 भाषाओं के औसत पर" / o200k for 2.5x and 1.73, "(कुछ high-end GPUs को छोड़कर)" for ₹65/GPU-hour, "8 October तक" for ThePrint, "निर्भर नहीं रह सकता" for the Sarthi quote.
+
+**v4 — SCRIPT update from new owner evidence (not a fact-check failure).** Source: sources/hf_owner_check_20261210.md (owner's live check of https://huggingface.co/chariot-ai, 10 Dec 2026, about 05:00 IST). New facts are tagged [C9][HF-CHECK]. Nothing else was changed.
+
+1. Scorecard 7:15: the line "हमारी research के समय तक (दिसंबर 2026 की शुरुआत) ... सिर्फ़ दो tokenizer दिखे" is now two VO lines. (a) The LLM's API, app and licence stay "जानकारी नहीं मिली" [C9]. (b) New dated line: "10 दिसंबर 2026 को हमने Hugging Face check किया: वहाँ company के दो tokenizers और एक speech-recognition, यानी ASR, model दिखे, लेकिन Chariot-1 LLM के weights नहीं।" [C9][HF-CHECK]. No licence is stated for the ASR model.
+2. On-screen 7:25 now reads "Hugging Face (10 Dec 2026): 2 tokenizers + 1 ASR model (Chariot-1-ASR Realtime) · Chariot-1 LLM weights नहीं · LLM API / licence: जानकारी नहीं मिली". The "replace with live re-check" note was removed.
+3. IndicShift 5:00 VO (former L130): "ये tokenizer है" changed to "IndicShift एक tokenizer है, पूरा model नहीं". On-screen 6:05 "tokenizer only" changed to "IndicShift: Apache 2.0 open source · GitHub + Hugging Face · tokenizer है, पूरा model नहीं". This way the line does not contradict the ASR model listing.
+4. The header PRODUCTION NOTE and the inline scorecard PRODUCTION NOTE were removed and replaced with one-line notes that cite sources/hf_owner_check_20261210.md. Draft label changed to v4.
+5. script_shorts.md: in Short 2 0:33, the VO and card now use the 10 Dec 2026 check date and the re-check note is gone. The sources card now reads "Hugging Face (chariot-ai, checked 10 Dec 2026)". The header PRODUCTION NOTE was replaced with a one-line note.
+
+### v5 (Main Brain, applying fact_check Round 4 verbatim)
+- L148 replaced with the fact-checker's exact R4-B wording (LLM not open-weight as of 10 Dec 2026; no company statement on future release).
+- O8: on-screen 7:25 names the ASR model "Chariot-1-ASR Realtime".

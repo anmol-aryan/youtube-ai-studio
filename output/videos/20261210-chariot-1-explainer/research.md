@@ -164,3 +164,6 @@ Suggested angle (Hinglish): "Chariot-1: Bharat ka 'from scratch' AI model, asal 
 - Any on-screen token-count demo is NOT done in this stage. If one is added, the producer must record the tool and version (for example `tiktoken` with a named encoding, and `indic-shift` from PyPI with its version), the exact Hindi/English input string, and the date run. The demo must show a measured result, not reuse the 2.5x claim.
 - Visuals: script-alphabet animation (भ ભ ଭ భ mapped to one symbol) as an original graphic, matching the developer's own example. No Chariot product screenshots unless rights are cleared.
 - Use the PIB date (26 Nov) for "announced", per the brief. Say "company ka daava" for every C5/C6/C8/C12 number.
+
+## Addendum (Main Brain, 2026-12-10): HF-CHECK
+**HF-CHECK [FACT, owner observation]** Owner checked https://huggingface.co/chariot-ai live on 2026-12-10 (~05:00 IST). It listed chariot-ai/chariot-1-asr-realtime, chariot-ai/indic-shift-262k and chariot-ai/indic-shift-131k. Chariot-1 LLM weights were not published. ASR model licence not recorded. chariot.in/news was not re-checked. Record: sources/hf_owner_check_20261210.md. Supersedes the cached-copy evidence in C9 for model listings.

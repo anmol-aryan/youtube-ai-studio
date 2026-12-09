@@ -39,16 +39,23 @@
       "result": "complete",
       "at": "2026-12-10T03:45:00+05:30",
       "report": "reports/PRE_PRODUCTION_*.json"
+    },
+    {
+      "stage": "FACT_CHECK",
+      "result": "complete",
+      "at": "2026-12-10T05:40:00+05:30",
+      "report": "reports/FACT_CHECK_fact-checker.json",
+      "note": "Rounds 4-5 after owner HF check; downstream narration, storyboard, metadata synced"
     }
   ],
   "blockers": [
-    "Before recording: live dated re-check of huggingface.co/chariot-ai and chariot.in/news (not reachable from cloud)",
     "edge-tts not installed",
     "Noto fonts not installed",
-    "Pexels/Pixabay API keys not set"
+    "Pexels/Pixabay API keys not set",
+    "Long-form voice estimate 11:15; plan --rate=+5% (about 10:43)"
   ],
   "revision_counts": {
-    "FACT_CHECK": 3,
+    "FACT_CHECK": 5,
     "QC": 0
   }
 }

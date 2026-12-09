@@ -650,7 +650,7 @@
     {
       "type": "text_card",
       "provider": "original",
-      "build_spec": "Recreated text card (no GitHub/Hugging Face logos, no screenshots). Line icons: generic code-brackets and generic box. Source line 'Source: GitHub Chariot-AI/indic-shift'.",
+      "build_spec": "Recreated text card (no GitHub/Hugging Face logos, no screenshots). Line icons: generic code-brackets and generic box. Source line 'Source: GitHub Chariot-AI/indic-shift'. The 16:9 card must keep 'tokenizer है, पूरा model नहीं' on its own line so it reads as the IndicShift scope note.",
       "variants": [
         "16:9 1920x1080",
         "9:16 1080x1920"
@@ -671,7 +671,11 @@
       "used_in_scenes": [
         "L28",
         "S3-06"
-      ]
+      ],
+      "on_screen_text_exact": {
+        "L28 (6:05)": "IndicShift: Apache 2.0 open source · GitHub + Hugging Face · tokenizer है, पूरा model नहीं",
+        "S3-06 (0:38)": "Open source · Apache 2.0"
+      }
     },
     {
       "type": "original_graphic",
@@ -727,7 +731,7 @@
     {
       "type": "original_graphic",
       "provider": "original",
-      "build_spec": "Two-column board 'पता है' (electric blue ticks) / 'पता नहीं' (amber question marks). Rows only from VO: launch, sizes, tokenizer open / LLM weights, public API, app, licence, training data, GPUs, compute. The 7:25 text is a PRODUCTION HOLD item: update after the live re-check.",
+      "build_spec": "Two-column board 'पता है' (electric blue ticks) / 'पता नहीं' (amber question marks). Rows only from VO: launch, sizes, tokenizer open / public API, app, licence (L34) and training data, GPUs, compute (added when L36 VO plays). Below the board, a dated Hugging Face check strip carries the exact 7:25 text; '2 tokenizers' and '1 ASR model (Chariot-1-ASR Realtime)' are neutral items (no claim that ASR weights are downloadable, no licence shown) and 'Chariot-1 LLM weights नहीं' gets an amber dash. For the v5 L148 line, pulse the date chip and the LLM-weights row once. No lock icon, no 'CLOSED' stamp, no red cross, no Hugging Face logo or screenshot. 9:16 variant (S2-06) uses the exact 0:33 Short 2 text. Source line: 'Source: PIB · Hugging Face (chariot-ai, checked 10 Dec 2026)'.",
       "variants": [
         "16:9 1920x1080",
         "9:16 1080x1920"
@@ -742,7 +746,8 @@
         "C3",
         "C7",
         "C9",
-        "C13"
+        "C13",
+        "HF-CHECK (sources/hf_owner_check_20261210.md)"
       ],
       "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
       "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
@@ -752,7 +757,11 @@
       "used_in_scenes": [
         "L34",
         "S2-06"
-      ]
+      ],
+      "on_screen_text_exact": {
+        "L34 (7:25)": "Hugging Face (10 Dec 2026): 2 tokenizers + 1 ASR model (Chariot-1-ASR Realtime) · Chariot-1 LLM weights नहीं · LLM API / licence: जानकारी नहीं मिली",
+        "S2-06 (0:33)": "Hugging Face, 10 Dec 2026: LLM weights नहीं · API/licence: जानकारी नहीं मिली"
+      }
     },
     {
       "type": "text_card",
@@ -1002,7 +1011,12 @@
         "S1-07",
         "S2-07",
         "S3-07"
-      ]
+      ],
+      "on_screen_text_exact": {
+        "S1-07": "Sources: OpenAI Help Center · Petrov et al. 2023 · Ahia et al. 2023 · Tamang & Bora 2024",
+        "S2-07": "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai, checked 10 Dec 2026)",
+        "S3-07": "Sources: PIB release (26 Nov 2026) · Chariot blog (company claims) · GitHub Chariot-AI/indic-shift"
+      }
     },
     {
       "type": "text_card",
@@ -1593,6 +1607,14 @@
       "used_in_scenes": [
         "L45"
       ]
+    }
+  ],
+  "updated": "2026-12-09",
+  "revisions": [
+    {
+      "date": "2026-12-09",
+      "by": "visual-director",
+      "change": "G27-scorecard: removed PRODUCTION HOLD, new build spec and exact 7:25 / S2-06 text from script v5/v4 (HF check 10 Dec 2026). G24-opensource-card: exact 6:05 text. G37-sources-card: exact Shorts sources text (Short 2 now 'checked 10 Dec 2026'). No downloads; counts unchanged."
     }
   ]
 }
