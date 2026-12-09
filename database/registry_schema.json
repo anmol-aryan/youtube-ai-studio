@@ -1,0 +1,36 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "YouTube AI Studio video registry",
+  "type": "object",
+  "required": ["videos"],
+  "properties": {
+    "videos": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["video_id", "title", "stage", "workspace", "created_at", "updated_at"],
+        "properties": {
+          "video_id": {"type": "string", "pattern": "^[0-9]{8}-[a-z0-9-]+$"},
+          "title": {"type": "string"},
+          "format": {"enum": ["long", "shorts", "both"]},
+          "stage": {"enum": ["IDEA", "RESEARCH", "SCRIPT", "FACT_CHECK", "PRE_PRODUCTION", "ASSET_CREATION", "EDIT", "QC", "READY_TO_UPLOAD", "UPLOADED_PRIVATE", "SCHEDULED_OR_PUBLIC", "BLOCKED"]},
+          "workspace": {"type": "string"},
+          "artifacts": {"type": "object", "additionalProperties": {"type": "string"}},
+          "sources": {"type": "array", "items": {"type": "string"}},
+          "blockers": {"type": "array", "items": {"type": "string"}},
+          "youtube": {
+            "type": "object",
+            "properties": {
+              "long_video_id": {"type": ["string", "null"]},
+              "short_video_ids": {"type": "array", "items": {"type": "string"}},
+              "privacy": {"enum": ["private", "unlisted", "public", null]},
+              "uploaded_at": {"type": ["string", "null"]}
+            }
+          },
+          "created_at": {"type": "string"},
+          "updated_at": {"type": "string"}
+        }
+      }
+    }
+  }
+}
