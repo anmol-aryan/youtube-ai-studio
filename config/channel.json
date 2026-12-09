@@ -53,10 +53,10 @@
     },
     "visuals": {
       "stock": [
-        "pexels",
         "pixabay"
       ],
-      "ai_generation": false
+      "ai_generation": false,
+      "notes": "Pexels paused new API keys (Dec 2026); Pixabay only."
     },
     "shorts": {
       "owner": "video-editor",

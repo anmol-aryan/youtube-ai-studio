@@ -1,6 +1,6 @@
 ---
 name: visual-director
-description: "Turn an approved script into a timed storyboard and a licence-safe asset plan using free stock (Pexels, Pixabay). Use at PRE_PRODUCTION and ASSET_CREATION after the script passes fact-check."
+description: "Turn an approved script into a timed storyboard and a licence-safe asset plan using free stock (Pixabay). Use at PRE_PRODUCTION and ASSET_CREATION after the script passes fact-check."
 tools: Read, Write, Edit, Glob, Grep, Bash, WebFetch
 ---
 
@@ -28,4 +28,4 @@ Deliver a consistent visual style guide and asset manifest for both 16:9 long-fo
 - Only list artifacts that exist and that you checked. If a tool or provider is missing, return `blocked` with the exact missing piece.
 
 ## Free stock only
-Use Pexels and Pixabay (budget 0, no AI generation). For each asset record in `asset_manifest.json`: provider, asset page URL, author, licence name, download date and where it is used. Prefer clips that do not show recognisable brands or people in misleading contexts.
+Use Pixabay only (budget 0; Pexels paused new API keys in Dec 2026, no AI generation). For each asset record in `asset_manifest.json`: provider, asset page URL, author, licence name, download date and where it is used. Prefer clips that do not show recognisable brands or people in misleading contexts.
