@@ -1,0 +1,45 @@
+{
+  "status": "complete",
+  "summary": "I scored all 15 developments in research.md from 1 to 10 on relevance, curiosity, freshness, evidence, visual potential with free stock, competition (10 = open field) and effort (10 = easy). The total counts Evidence twice (maximum 80), to penalise ideas built on unconfirmed or secondary reports. I then ranked the top 10, each with a Hinglish working title, central question, audience promise, 3 hooks, why viewers care, the evidence available and still needed (by D-claim ID), visual feasibility, long-form fit, 2 Shorts angles and a score rationale. The ranking is: 1 D2 Chariot-1 (62), 2 D1 free AI offers ending (58), 3 D14 AlphaGenome 2 (58), 4 D11 chips ATMP vs fab (56), 5 D9 deepfakes and fraud (55), 6 D4 IT jobs (55), 7 D6 UPI AI agents (55, conditional on NPCI confirmation), 8 D15 BCI (51), 9 D10 Gemini glasses (51), 10 D8 Gaganyaan (51). D7 DPDP (50) is the reserve. My recommendation for the first video is D2: its core facts come from a primary PIB/MeitY release, its explainer on tokens and Indic-language AI will stay valid for months, it works with stock and our own graphics, and competition is moderate. D1 is the runner-up and should be produced quickly. I added no new facts. I used web search only for a saturation check.",
+  "artifacts": [
+    "output/ideas/20261210-idea-research/ideas_ranked.md",
+    "output/ideas/20261210-idea-research/reports/IDEA_topic-strategist.json"
+  ],
+  "sources": [
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725",
+    "https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01",
+    "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "https://www.communicationstoday.co.in/indias-first-chip-shipments-are-real-not-fabs/",
+    "https://www.businesstoday.in/technology/story/govt-tightens-rules-on-ai-generated-content-mandates-labels-and-faster-takedowns-515505-2026-02-10",
+    "https://theprint.in/india/cybercrime-saw-24-spike-in-2025-indians-lost-rs-22495-crore-mainly-in-investment-scams/2859930",
+    "https://india.entrepreneur.com/business-news/from-tcs-to-techm-headcount-declines-echo-vembus-it-hiring-concerns",
+    "https://www.peoplematters.in/news/talent-management/tcs-to-wipro-big-it-firms-saw-hiring-stall-added-only-17-employees-in-nine-months-48094",
+    "https://inc42.com/buzz/npci-to-launch-agentic-payments-on-upi-report/",
+    "https://inc42.com/buzz/gff-2026-npci-launches-instant-card-issuing-atms-deepens-ai-push/",
+    "https://health.ucdavis.edu/surgery/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+    "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+    "https://www.gizbot.com/amphtml/how-to/how-to-avoid-getting-charged-for-chatgpt-go-after-the-free-12-month-period-in-india-120399.html",
+    "https://www.cashify.in/news/cancel-your-chatgpt-go-subscription-now-to-avoid-unexpected-charges",
+    "https://yourstory.com/ai-story/chariot-1-ai-models-meity-indiaai-mission",
+    "https://swarajyamag.com/tech/indiaai-mission-marks-new-milestone-with-launch-of-indigenous-chariot-1-language-and-speech-models",
+    "https://trak.in/hindi/is-ai-threatening-jobs-tcs-lays-off-30000-employees-in-6-months/",
+    "https://navbharatlive.com/business/indian-it-sector-tcs-revealed-plan-cut-2-percent-workforce-in-fy26-1298755.html",
+    "https://www.thequint.com/hindi/webqoof/digital-arrest-online-scam-these-measures-will-prevent-you-from-falling-intro-money-trap",
+    "https://www.aajtak.in/technology/tech-news/story/cyber-scams-digital-arrest-authority-urgency-fear-ttecr-dskc-2530539-2026-04-24",
+    "https://www.businesstoday.in/technology/story/microns-sanand-plant-puts-india-on-the-chip-map-but-the-hard-part-begins-now-519149-2026-03-05"
+  ],
+  "risks_or_unknowns": [
+    "The scores are editorial judgements, not audience data. The channel has no analytics history yet.",
+    "The competition scan used web search results only. YouTube itself was not searched and no result pages were opened, so competition scores are approximate. The competition URLs above are search-result signals, not fact sources.",
+    "D2: the benchmarks and the tokenizer claim (D2-C3) are self-reported. Licence and availability are unknown. PIB and Drishti give different dates (26 vs 28 Nov). The PIB page may have been a cached copy and must be reopened.",
+    "D1: all offer terms come from secondary media. The Reuters user figures date from Dec 2025. The hook loses value once renewals pass.",
+    "D6 rests on an unconfirmed Reuters/Inc42 report and NPCI declined to comment. Do not produce it without an official NPCI circular.",
+    "D8's delay date comes from unnamed officials. D4 needs Q2 FY27 data. D15-C2 (Neuralink) has an undated secondary source and should be dropped or replaced.",
+    "D9 must not attribute the ₹22,495-crore fraud losses to AI or deepfakes.",
+    "Small possible perception issue: D3 (left out of the top 10) covers model launches from several AI labs, including the vendor of the AI tooling used in this pipeline. Neutral framing would be needed if it is ever chosen.",
+    "The local system clock shows 2026-12-09. The Main Brain gave the date as 2026-12-10."
+  ],
+  "next_action": "Main Brain: pick the first video (recommended: D2 Chariot-1; runner-up: D1, which is time-sensitive). If D2 is chosen, create a video workspace (for example 20261210-chariot-1-explainer). Have the trend-researcher or fact-checker reopen the PIB release and look for an official model card or licence and an IndiaAI Mission page. Then brief the scriptwriter with the conditions in section 3 of ideas_ranked.md. Since this was a 'Research 10 ideas' command, present the ranking to the owner. Do not render or publish."
+}
