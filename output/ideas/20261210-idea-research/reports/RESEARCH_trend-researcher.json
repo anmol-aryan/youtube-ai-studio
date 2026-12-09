@@ -1,0 +1,50 @@
+{
+  "status": "complete",
+  "summary": "Researched and ranked 15 explainer candidates (D1-D15) for the 20261210-idea-research run: free AI subscriptions ending in India (D1), the Chariot-1 sovereign model (D2), GPT-6 Astra and the AGI claim alongside Gemini 4 (D3), AI and Indian IT headcount (D4), humanoid robots moving into real jobs (D5), AI agents making UPI payments (D6), the DPDP phased rollout (D7), the Gaganyaan G1 delay (D8), deepfake labelling rules and cyber-fraud data (D9), Google's Gemini glasses (D10), Indian chip packaging plants versus a wafer fab (D11), Genie 4 world models (D12), quantum logical qubits (D13), AlphaGenome 2 (D14) and brain-computer interfaces (D15). Each entry has a why-now, audience relevance, 2-5 labelled claims (fact, claim, forecast or opinion) with URL, publisher, publication date and access date 2026-12-10, counterpoints, free-stock visual potential and a suggested Hinglish angle. Every cited page was opened. Primary sources are used where available (PIB, Google, Google DeepMind, IEA, UC Davis Health); the rest are reputable outlets.",
+  "artifacts": [
+    "output/ideas/20261210-idea-research/research.md",
+    "output/ideas/20261210-idea-research/reports/RESEARCH_trend-researcher.json"
+  ],
+  "sources": [
+    "https://www.businesstoday.in/technology/photo/chatgpt-go-gemini-pro-perplexity-pro-when-indias-free-ai-offers-end-and-what-they-cost-after-570545-2026-12-01",
+    "https://techcrunch.com/2026/08/18/perplexitys-free-ai-offer-left-it-with-millions-more-users-in-india/",
+    "https://www.khaleejtimes.com/business/tech/with-freebies-openai-google-vie-for-indian-users-and-training-data-2",
+    "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725",
+    "https://www.drishtiias.com/daily-updates/daily-news-analysis/indiaai-mission-supported-chariot-1-foundation-models-launched/print_manually",
+    "https://axios.com/2026/09/03/openai-astra-gpt-6-agi-brockman",
+    "https://techcrunch.com/2026/09/22/openai-launches-gpt-6-sol-and-luna/",
+    "https://blog.google/innovation-and-ai/technology/ai/google-ai-updates-november-2026/",
+    "https://iea.org/news/data-centre-electricity-use-surged-in-2025-even-with-tightening-bottlenecks-driving-a-scramble-for-solutions",
+    "https://india.entrepreneur.com/business-news/from-tcs-to-techm-headcount-declines-echo-vembus-it-hiring-concerns",
+    "https://www.peoplematters.in/news/talent-management/tcs-to-wipro-big-it-firms-saw-hiring-stall-added-only-17-employees-in-nine-months-48094",
+    "https://www.therobotreport.com/boston-dynamics-atlas-humanoid-lands-first-non-automotive-trial/",
+    "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+    "https://www.therobotreport.com/category/robots-platforms/humanoids/",
+    "https://inc42.com/buzz/npci-to-launch-agentic-payments-on-upi-report/",
+    "https://inc42.com/buzz/gff-2026-npci-launches-instant-card-issuing-atms-deepens-ai-push/",
+    "https://www.mondaq.com/dpdp-act-and-rules-2025-the-2026-compliance-milestones-businesses-cant-afford-to-miss/1830402",
+    "https://www.businesstoday.in/science/story/when-will-indians-fly-to-space-isros-gaganyaan-mission-may-face-another-launch-delay-568958-2026-11-23",
+    "https://www.businesstoday.in/technology/story/govt-tightens-rules-on-ai-generated-content-mandates-labels-and-faster-takedowns-515505-2026-02-10",
+    "https://theprint.in/india/cybercrime-saw-24-spike-in-2025-indians-lost-rs-22495-crore-mainly-in-investment-scams/2859930",
+    "https://9to5google.com/2026/11/12/google-intelligent-eyewear-glasses/",
+    "https://www.communicationstoday.co.in/indias-first-chip-shipments-are-real-not-fabs/",
+    "https://techcrunch.com/2026/10/27/googles-genie-4-world-model-adds-audio-more-realistic-worlds-and-real-time-steering/",
+    "https://interestingengineering.com/ai-robotics/7-quantum-computing-breakthroughs-that-made-headlines-in-2026",
+    "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/",
+    "https://health.ucdavis.edu/surgery/news/headlines/brain-computer-interface-enables-independent-accurate-communication-for-man-living-with-als/2026/06",
+    "https://mezha.ua/en/news/neuralink-telepathy-2-years-of-tests-308110/"
+  ],
+  "risks_or_unknowns": [
+    "Access date: recorded as 2026-12-10 as instructed. The local system clock showed 2026-12-09. Some pages were returned by the fetch tool as cached copies, so every URL used in a script must be reopened at the script or fact-check stage.",
+    "Several items rely on secondary reporting, not primary documents: the NPCI Unified Agent Protocol (launch not confirmed; NPCI declined comment), the Gaganyaan G1 delay (unnamed officials), the DPDP timeline (law-firm analysis, not the Gazette), the deepfake IT Rules (news report, not the Gazette), humanoid robot news (no Boston Dynamics, Agility or NVIDIA primary pages opened), and the quantum roundup (secondary; some results are preprints).",
+    "Company-reported benchmarks are not independently verified: Chariot-1 error rates and tokenizer gains, OpenAI factuality and cost claims, AlphaGenome 2 performance, Neuralink outcomes.",
+    "Date gaps: the Axios GPT-6 Astra date is taken from the URL (2026-09-03); the IEA and Mezha pages show no publication date; the Reuters/Khaleej user figures are from Dec 2025 and may be out of date.",
+    "D4 lacks Q2 FY27 (Jul-Sep 2026) IT headcount data; add it before scripting.",
+    "D9: the cited fraud data does not attribute losses to AI or deepfakes; the script must not imply it does.",
+    "D10 Google glasses: no India launch reported and no independent reviews yet.",
+    "Visual rights: company footage (Boston Dynamics, Google Genie demos, ISRO, product images) must not be used without a documented licence. Several topics (D12, D13, D7) depend mostly on graphics because free stock is limited.",
+    "The TechCrunch source mentions an Anthropic Opus 5.5 release; I (the researcher) run on a model with that name. It is cited only as a neutral competitive fact and should be weighted like any other company claim.",
+    "No user memory was used for this research."
+  ],
+  "next_action": "Main Brain: give this brief to topic-strategist for final selection. Suggested shortlist: D1, D2, D4, D6, D7 (strong India relevance and practical value), with D3 or D11 as a curiosity-led option. For the chosen topic, run a focused research pass to get the primary documents (MeitY Gazette for D7/D9, an NPCI circular for D6, an ISRO statement for D8, Q2 FY27 company filings for D4) before handing off to scriptwriter."
+}
