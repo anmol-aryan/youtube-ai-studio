@@ -1,0 +1,20 @@
+{
+  "status": "complete",
+  "summary": "Wrote thumbnail_prompt.md with 3 distinct, truthful 16:9 (1280x720) concepts for the long-form, each tied to an actual script segment. A 'Token split' (RECOMMENDED): the Hindi word भाषाओं split into coloured blocks, text 'हिंदी में ज़्यादा Tokens?' + 'Chariot-1' chip (5 words), labelled 'illustration' because no token demo has been run; it mirrors the 0:00 hook and 3:15-5:00 segment. B '4 Scripts, एक आवाज़': भ ભ ଭ భ mapping into one shared atom (IndicShift segment 5:00-6:35). C 'Chariot-1 / पता है / पता नहीं?': scorecard board (7:15-8:20), which depends on the pre-recording live Hugging Face/chariot.in re-check. Each concept has its rationale, exact text, composition, background source (A and B are pure original graphics; C uses an optional Pexels/Pixabay query with a graphic fallback), colour use from the brand palette (navy/electric blue/white + amber for uncertainty), a no-AI image prompt and a layer-by-layer Pillow build spec (positions, font sizes, fonts, the RAQM layout engine, timestamp safe zone, 320x180 mobile check). None of the concepts uses logos, faces, screenshots, quotes, numbers, rival/beats framing or flags. No images were generated or downloaded.",
+  "artifacts": [
+    "thumbnail_prompt.md",
+    "reports/PRE_PRODUCTION_thumbnail-designer.json"
+  ],
+  "sources": [
+    "https://github.com/notofonts",
+    "https://fonts.google.com/noto"
+  ],
+  "risks_or_unknowns": [
+    "No Noto fonts are installed locally (fc-list found none). NotoSansDevanagari, NotoSans, and for concept B NotoSansGujarati/Oriya/Telugu (SIL OFL, free) must be downloaded before rendering. Pillow 13.0.0 with libraqm is present, which is required for correct Devanagari shaping.",
+    "Concept A's token split is grapheme-based and illustrative, not real tokenizer output. Keep the 'illustration' micro-label, or replace the split with real recorded tokenizer output if the DEMO-TBD is run.",
+    "Concept C's 'पता नहीं?' side relies on the scorecard (LLM weights/API/licence not found). If the live re-check finds them published, revise or drop C.",
+    "Concept C's stock background (if used instead of the graphic fallback) needs its licence page, photographer and download date recorded, and it must not show brand logos.",
+    "The thumbnail and the SEO title must not be paired with 'launched 26 Nov', 'ChatGPT rival' or 'beats X' wording."
+  ],
+  "next_action": "Approve concept A (optionally B as the A/B variant). At ASSET_CREATION, have the asset owner download the Noto fonts (OFL) into assets/fonts/, render thumbnails/thumb_A.png from the Pillow spec while keeping thumbnails/src/, and run the 320x180 mobile and Devanagari-shaping checks. Then pass the rendered file to quality-controller. Share the title-pairing note with seo-specialist."
+}

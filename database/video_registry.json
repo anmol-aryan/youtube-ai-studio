@@ -1,3 +1,40 @@
 {
-  "videos": []
+  "videos": [
+    {
+      "video_id": "20261210-chariot-1-explainer",
+      "title": "Chariot-1 क्या है? हिंदी के tokens अक्सर महँगे क्यों पड़ते हैं",
+      "format": "both",
+      "stage": "ASSET_CREATION",
+      "workspace": "output/videos/20261210-chariot-1-explainer",
+      "artifacts": {
+        "research.md": "research.md",
+        "script_long.md": "script_long.md",
+        "script_shorts.md": "script_shorts.md",
+        "fact_check.md": "fact_check.md",
+        "storyboard.json": "storyboard.json",
+        "asset_manifest.json": "asset_manifest.json",
+        "style_guide.md": "style_guide.md",
+        "thumbnail_prompt.md": "thumbnail_prompt.md",
+        "metadata.json": "metadata.json",
+        "narration/": "narration/"
+      },
+      "sources": [
+        "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725"
+      ],
+      "blockers": [
+        "Before recording: live dated re-check of huggingface.co/chariot-ai and chariot.in/news (not reachable from cloud)",
+        "edge-tts not installed",
+        "Noto fonts not installed",
+        "Pexels/Pixabay API keys not set"
+      ],
+      "youtube": {
+        "long_video_id": null,
+        "short_video_ids": [],
+        "privacy": null,
+        "uploaded_at": null
+      },
+      "created_at": "2026-12-10T02:32:00+05:30",
+      "updated_at": "2026-12-10T03:45:00+05:30"
+    }
+  ]
 }

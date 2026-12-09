@@ -1,0 +1,90 @@
+{
+  "video_id": "20261210-chariot-1-explainer",
+  "stage": "PRE_PRODUCTION",
+  "draft": "v1 (2026-12-09). Based on script_long.md v3 and script_shorts.md v3 (fact_check.md round 3: PASS). Chapters provisional until EDIT.",
+  "long_form": {
+    "title_options": [
+      "Chariot-1 क्या है? हिंदी के tokens अक्सर महँगे क्यों पड़ते हैं",
+      "हिंदी AI के लिए 'महँगी' क्यों? Chariot-1 और IndicShift समझिए",
+      "Chariot-1 Explained: क्या पता है, क्या अभी पता नहीं",
+      "भारत का Chariot-1 AI model: दावे, facts और खुले सवाल",
+      "Tokens, IndicShift और Chariot-1: Indian languages का AI हिसाब"
+    ],
+    "recommended_title": "Chariot-1 क्या है? हिंदी के tokens अक्सर महँगे क्यों पड़ते हैं",
+    "recommended_title_rationale": "Leads with the searchable name (Chariot-1) plus the video's strongest beat (research.md rank 1, tokens). 'अक्सर' matches the script's hedge ('बहुत से models', 'model पर depend करता है'). No rival or superiority framing, no launch date. About 58 characters.",
+    "description": "Chariot-1 असल में क्या है, और कई AI models में हिंदी 'महँगी' क्यों पड़ती है?\n\n26 November 2026 की PIB release के मुताबिक MeitY Secretary एस. कृष्णन ने भारत मंडपम, नई दिल्ली में Chariot-1 foundation models launch किए (company के event page पर तारीख 25 November है)। इन्हें Noida की Chariot Artificial Intelligence ने बनाया है। इस video में: foundation model और Mixture-of-Experts, tokens का हिसाब, IndicShift tokenizer और TTS के दावे, IndiaAI Mission का context और खुले सवाल।\n\nध्यान दें: IndicShift, TTS और training के सभी numbers company के अपने दावे हैं; independent जाँच हमें नहीं मिली। हमारी research के समय (दिसंबर 2026 की शुरुआत) तक Chariot-1 LLM के weights, public API या licence की जानकारी हमें नहीं मिली।\n\nChapters:\n0:00 Tokens का सवाल\n0:35 Chariot-1: क्या announce हुआ\n2:00 Foundation model और Mixture-of-Experts\n3:15 हिंदी के tokens अक्सर महँगे क्यों\n5:00 IndicShift tokenizer: company के दावे\n6:35 TTS के दावे\n7:15 Scorecard: क्या पता है, क्या नहीं\n8:20 IndiaAI Mission का बड़ा picture\n9:25 Balanced take और खुले सवाल\n10:00 आख़िरी बात\n\nSources:\nPIB release (26 Nov 2026): https://pib.gov.in/PressReleasePage.aspx?PRID=2341725\nChariot event page: https://chariot.in/chariot-one/\nIndicShift blog (company): https://chariot.in/news/indic-shift/\nTTS page (company): https://chariot.in/news/introducing-chariot-1-tts-multilingual/\nIndicShift code: https://github.com/Chariot-AI/indic-shift\nIndiaAI Mission (PIB, 2024): https://pib.gov.in/PressReleasePage.aspx?PRID=2012355\nLok Sabha reply (PIB, 2026): https://pib.gov.in/PressReleasePage.aspx?PRID=2245063\nBommasani et al. 2021: https://arxiv.org/abs/2108.07258\nMixtral, Jiang et al. 2024: https://arxiv.org/abs/2401.04088\nOpenAI Help Center: https://help.openai.com/en/articles/4936856-what-are-tokens-and-how-to-count-them\nPetrov et al. 2023: https://arxiv.org/abs/2305.15425\nAhia et al. 2023: https://arxiv.org/abs/2305.13707\nTamang & Bora 2024: https://arxiv.org/abs/2411.12240\nRana et al. (Krutrim AI) 2025: https://arxiv.org/html/2511.03237v1\nबाकी sources (ThePrint, Business Today, Inc42, VARINDIA) pinned comment में।\n\nDisclosure: इस video की narration AI text-to-speech से बनी synthetic आवाज़ है, किसी असली व्यक्ति की आवाज़ नहीं।\nStock footage: [STOCK_CREDITS_PLACEHOLDER: Pexels/Pixabay creators के नाम और links]\n\n#Chariot1 #IndiaAI #AIHindi",
+    "description_length_note": "Estimated at roughly 2,300-2,450 characters by manual count; no shell tool was available to count exactly. QC must verify the final count (target 1500-2500, YouTube limit 5000) after the stock-credit placeholder is filled. If over 2500, move Ahia et al. and Rana et al. to the pinned comment first.",
+    "chapters": [
+      {"start": "0:00", "title": "Tokens का सवाल", "script_section": "HOOK [0:00-0:35]", "provisional": true},
+      {"start": "0:35", "title": "Chariot-1: क्या announce हुआ", "script_section": "[0:35-2:00]", "provisional": true},
+      {"start": "2:00", "title": "Foundation model और Mixture-of-Experts", "script_section": "[2:00-3:15]", "provisional": true},
+      {"start": "3:15", "title": "हिंदी के tokens अक्सर महँगे क्यों", "script_section": "[3:15-5:00]", "provisional": true},
+      {"start": "5:00", "title": "IndicShift tokenizer: company के दावे", "script_section": "[5:00-6:35]", "provisional": true},
+      {"start": "6:35", "title": "TTS के दावे", "script_section": "[6:35-7:15]", "provisional": true},
+      {"start": "7:15", "title": "Scorecard: क्या पता है, क्या नहीं", "script_section": "[7:15-8:20]", "provisional": true},
+      {"start": "8:20", "title": "IndiaAI Mission का बड़ा picture", "script_section": "[8:20-9:25]", "provisional": true},
+      {"start": "9:25", "title": "Balanced take और खुले सवाल", "script_section": "[9:25-10:00]", "provisional": true},
+      {"start": "10:00", "title": "आख़िरी बात", "script_section": "[10:00-10:30]", "provisional": true}
+    ],
+    "chapters_note": "Timestamps come from script_long.md v3 scene timestamps, not from a render. They will shift if the DEMO-TBD lines are cut (likely) and with actual TTS pacing. Re-time every chapter against the final render after EDIT, keep 0:00 first, at least 3 chapters, each at least 10 seconds, and update both this array and the description.",
+    "tags": [
+      "Chariot-1",
+      "Chariot AI",
+      "IndicShift",
+      "IndiaAI Mission",
+      "Indian foundation model",
+      "AI tokens",
+      "tokenizer explained",
+      "Hindi AI",
+      "Indian languages AI",
+      "Mixture of Experts",
+      "Hindi text to speech",
+      "MeitY",
+      "foundation model kya hai",
+      "AI explained in Hindi",
+      "LLM Hindi"
+    ],
+    "hashtags": ["#Chariot1", "#IndiaAI", "#AIHindi"],
+    "categoryId": "28",
+    "category_name": "Science & Technology",
+    "defaultLanguage": "hi",
+    "defaultAudioLanguage": "hi",
+    "pinned_comment_draft": "आप AI से किस भाषा में सबसे ज़्यादा बात करते हैं? Comment में बताइए।\n\nयाद रहे: video में Chariot के सभी numbers (IndicShift, TTS, training) company के अपने दावे हैं; independent जाँच हमें नहीं मिली। कोई गलती दिखे तो source के साथ बताइए।\n\nबाकी sources:\nThePrint (IndiaAI compute subsidy analysis): https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/\nBusiness Today (BharatGen Patram 1.5): https://www.businesstoday.in/technology/story/bharatgen-launches-patram-1-5-a-made-in-india-ai-model-that-can-read-messy-handwritten-documents-569849-2026-11-26\nInc42 (Chariot company details): https://inc42.com/buzz/indiaai-mission-backed-chariot-ai-unveils-11-bn-parameter-llm-speech-models/\nVARINDIA (co-founder quote): https://www.varindia.com/news/chariot-launches-indiaai-backed-language-and-speech-models\nChariot on Hugging Face: https://huggingface.co/chariot-ai"
+  },
+  "shorts": [
+    {
+      "short_id": "short_1",
+      "script_ref": "script_shorts.md Short 1",
+      "title": "हिंदी AI के लिए 'महँगी' क्यों? Tokens समझिए #Shorts",
+      "description": "कई AI models में हिंदी text, अंग्रेज़ी से ज़्यादा tokens में टूटता है, और tokens का मतलब है cost, speed और memory। पर ये gap model पर depend करता है।\nSources: OpenAI Help Center · Petrov et al. 2023 (https://arxiv.org/abs/2305.15425) · Ahia et al. 2023 (https://arxiv.org/abs/2305.13707) · Tamang & Bora 2024 (https://arxiv.org/abs/2411.12240)\nNarration: AI text-to-speech (synthetic आवाज़)।\n#Shorts #AIHindi"
+    },
+    {
+      "short_id": "short_2",
+      "script_ref": "script_shorts.md Short 2",
+      "title": "Chariot-1: official तौर पर क्या बताया गया? #Shorts",
+      "description": "26 November 2026 की PIB release में Chariot-1 के बारे में क्या बताया गया, और क्या अभी पता नहीं। हमारी research के समय (दिसंबर 2026 की शुरुआत) तक LLM weights, API या licence की जानकारी हमें नहीं मिली।\nSource: https://pib.gov.in/PressReleasePage.aspx?PRID=2341725\nNarration: AI text-to-speech (synthetic आवाज़)।\n#Shorts #Chariot1 #IndiaAI"
+    },
+    {
+      "short_id": "short_3",
+      "script_ref": "script_shorts.md Short 3",
+      "title": "भ ભ ଭ భ: एक ही आवाज़? IndicShift tokenizer #Shorts",
+      "description": "Chariot का IndicShift tokenizer अलग Indian scripts के अक्षरों को साझा 'atoms' पर map करता है। Tokens और performance के numbers company के अपने दावे हैं; independent जाँच हमें नहीं मिली। Tokenizer Apache 2.0 में open source है।\nSources: https://chariot.in/news/indic-shift/ · https://github.com/Chariot-AI/indic-shift\nNarration: AI text-to-speech (synthetic आवाज़)।\n#Shorts #AIHindi"
+    }
+  ],
+  "compliance_checks": {
+    "no_launched_26_nov_wording": "26 Nov appears only as the PIB release date; the 25 Nov event-page date is stated in the description.",
+    "no_same_day_patram_framing": "Patram 1.5 appears only as a Business Today source link in the pinned comment; no date pairing with Chariot-1.",
+    "developer_numbers_as_company_claims": "No Chariot numbers in titles or tags; description, pinned comment and Short 3 call them company claims.",
+    "llm_availability_not_settled": "Worded as 'हमारी research के समय (दिसंबर 2026 की शुरुआत) तक ... जानकारी हमें नहीं मिली', matching script v3.",
+    "no_chatgpt_rival_or_superiority_framing": "None in titles, description, tags or hashtags.",
+    "synthetic_voice_disclosure": "Present in long-form description and all three Shorts descriptions.",
+    "hashtags_max_3": "Long-form: 3. Shorts: 2-3 each."
+  },
+  "pre_upload_todo": [
+    "Re-time chapters against the final render after EDIT and set provisional=false.",
+    "Fill the stock footage credit placeholder from the visual-director/video-editor asset log.",
+    "After the live re-check of huggingface.co/chariot-ai and chariot.in/news, update the LLM-availability sentence (long-form description and Short 2 description) to match the recorded VO and the check date.",
+    "Verify the exact description character count.",
+    "Publishing-manager: decide whether YouTube's altered/synthetic content setting applies (TTS narration only, no realistic person or event depiction)."
+  ]
+}
