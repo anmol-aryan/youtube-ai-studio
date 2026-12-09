@@ -4,20 +4,22 @@
   "owner": "visual-director",
   "created": "2026-12-09",
   "inputs": [
-    "script_long.md (v3)",
-    "script_shorts.md (v3)",
+    "script_long.md (v5)",
+    "script_shorts.md (v4)",
+    "sources/hf_owner_check_20261210.md",
+    "fact_check.md (Round 4)",
     "config/channel.json",
     "brief.md"
   ],
   "style_guide": "style_guide.md",
   "asset_manifest": "asset_manifest.json",
   "global_rules": [
-    "Narration and on-screen text are parsed verbatim from the v3 scripts; do not edit wording in the edit — send changes back to the scriptwriter.",
+    "Narration and on-screen text are parsed verbatim from script_long.md v5 and script_shorts.md v4; do not edit wording in the edit — send changes back to the scriptwriter.",
     "Only free stock (Pexels, Pixabay) and original graphics. No AI-generated imagery (config visuals.ai_generation=false). No company footage, screenshots or logos (Chariot, PIB/GoI emblem, OpenAI, Google, Meta, Mistral, ElevenLabs, BharatGen, ThePrint, GitHub, Hugging Face).",
     "Stock never stands in for Chariot's systems, the launch event or any named person. Every stock shot in a Chariot-context scene carries its disclosure_label.",
     "Every Chariot-sourced number is on screen with the COMPANY CLAIM stamp (G22) and 'Source: Chariot (company claim)'.",
     "Illustrative token splits are labelled 'Illustration — not a measurement' until the DEMO-TBD run exists.",
-    "PRODUCTION HOLD items (L34, S2-06) must be updated after the live re-check before recording.",
+    "Hugging Face status (L34 7:25, S2-06 0:33, Short 2 sources card) is a dated statement from the owner's live check on 10 Dec 2026 (sources/hf_owner_check_20261210.md); always keep the date on screen. No lock icon, 'CLOSED' stamp or red cross for the Chariot-1 LLM: the script says it is not open-weight as of 10 Dec 2026 and explicitly does not call it permanently closed.",
     "Times are approximate; the editor re-times scenes to the final voice track and keeps scene order."
   ],
   "long_form": {
@@ -911,18 +913,18 @@
           40
         ],
         "narration": [
-          "जो पक्का है — IndicShift Apache 2.0 licence के साथ GitHub और Hugging Face पर open source है; और ये tokenizer है, पूरा model नहीं।"
+          "जो पक्का है — IndicShift Apache 2.0 licence के साथ GitHub और Hugging Face पर open source है; और IndicShift एक tokenizer है, पूरा model नहीं।"
         ],
         "claims": [
           "C7"
         ],
-        "visual_purpose": "What is confirmed: tokenizer is open source under Apache 2.0.",
+        "visual_purpose": "What is confirmed: IndicShift is an open-source tokenizer under Apache 2.0, not a full model.",
         "shot_type": "Recreated text card",
         "motion": "Card fades up with electric-blue tick",
         "on_screen_text": [
           {
             "at": "6:05",
-            "text": "Open source: Apache 2.0 · GitHub + Hugging Face · tokenizer only"
+            "text": "IndicShift: Apache 2.0 open source · GitHub + Hugging Face · tokenizer है, पूरा model नहीं"
           }
         ],
         "source_line": "Source: GitHub Chariot-AI/indic-shift",
@@ -1102,42 +1104,41 @@
         "format": "long_16x9",
         "aspect_ratio": "16:9",
         "resolution": "1920x1080",
-        "time_range": "7:15–7:37",
-        "time_note": "approximate; final timing follows the recorded voice track",
+        "time_range": "7:15–7:42",
+        "time_note": "approximate; four VO lines (about 68 words, about 28 s at 145 wpm) since script v5, so the scorecard section may run about 10 s past the script's 7:15–8:20 estimate; re-time to the recorded voice track",
         "narration_vo_index": [
           47,
           48,
-          49
+          49,
+          50
         ],
         "narration": [
           "तो scorecard। पता है — launch हुआ, sizes बताए गए, और tokenizer open है।",
-          "पता नहीं — Chariot-1 LLM के weights, public API, app या licence। हमारी research के समय तक (दिसंबर 2026 की शुरुआत) हमें इनकी जानकारी नहीं मिली; Hugging Face पर company के सिर्फ़ दो tokenizer दिखे।",
-          "इसका मतलब ये नहीं कि model closed है — बस public जानकारी हमें नहीं मिली।"
+          "पता नहीं — Chariot-1 LLM का public API, app या licence; इनकी जानकारी हमें नहीं मिली।",
+          "10 दिसंबर 2026 को हमने Hugging Face check किया: वहाँ company के दो tokenizers और एक speech-recognition, यानी ASR, model दिखे, लेकिन Chariot-1 LLM के weights नहीं।",
+          "यानी 10 दिसंबर 2026 तक Chariot-1 LLM open-weight नहीं है। Company इसे आगे release करेगी या नहीं, इस पर company का कोई बयान हमें नहीं मिला — इसलिए हम इसे हमेशा के लिए \"closed\" भी नहीं कह रहे।"
         ],
         "claims": [
           "C1",
           "C3",
           "C7",
-          "C9"
+          "C9",
+          "HF-CHECK"
         ],
-        "visual_purpose": "Scorecard: known vs unknown.",
-        "shot_type": "Two-column board",
-        "motion": "Rows tick in left column, then question marks right",
+        "visual_purpose": "Scorecard: known vs unknown, then the dated Hugging Face check (10 Dec 2026) and the 'not open-weight as of that date, future release unknown' framing.",
+        "shot_type": "Two-column board, then a dated Hugging Face check strip below it",
+        "motion": "Line 1: rows tick in left column (launch, sizes, tokenizer open). Line 2: amber question marks for public API, app, licence. Line 3: dated strip slides up with the 7:25 card (2 tokenizers + 1 ASR model as neutral items; 'Chariot-1 LLM weights नहीं' as an amber dash). Line 4 (v5 L148): the '10 Dec 2026' date chip and the LLM-weights row pulse once; no lock icon, no 'CLOSED' stamp, no red cross, no new text.",
         "on_screen_text": [
           {
             "at": "7:25",
-            "text": "LLM weights / API / licence: नहीं मिले (हमारी research, दिसंबर 2026 की शुरुआत)",
-            "note": "PRODUCTION HOLD: replace research-period wording with the live re-check date before recording"
+            "text": "Hugging Face (10 Dec 2026): 2 tokenizers + 1 ASR model (Chariot-1-ASR Realtime) · Chariot-1 LLM weights नहीं · LLM API / licence: जानकारी नहीं मिली"
           }
         ],
-        "source_line": "Source: PIB · Hugging Face (chariot-ai)",
+        "source_line": "Source: PIB · Hugging Face (chariot-ai, checked 10 Dec 2026)",
         "disclosure_label": null,
         "assets": [
           "G27-scorecard",
           "G43-bg-loop"
-        ],
-        "flags": [
-          "PRODUCTION HOLD: live dated re-check of huggingface.co/chariot-ai and chariot.in/news required before recording; update 7:25 text if anything changed"
         ]
       },
       {
@@ -1145,10 +1146,10 @@
         "format": "long_16x9",
         "aspect_ratio": "16:9",
         "resolution": "1920x1080",
-        "time_range": "7:37–7:47",
+        "time_range": "7:42–7:50",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          50
+          51
         ],
         "narration": [
           "तुलना के लिए, 26 November को BharatGen ने Patram 1.5 नाम का 7 billion parameter का model निकाला, जिसके weights Hugging Face पर हैं।"
@@ -1177,11 +1178,11 @@
         "format": "long_16x9",
         "aspect_ratio": "16:9",
         "resolution": "1920x1080",
-        "time_range": "7:47–8:00",
+        "time_range": "7:50–8:00",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          51,
-          52
+          52,
+          53
         ],
         "narration": [
           "Training data, GPUs, कुल compute — ये भी नहीं बताए गए।",
@@ -1215,7 +1216,7 @@
         "time_range": "8:00–8:08",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          53
+          54
         ],
         "narration": [
           "और PIB इसे \"पहली चार teams\" में गिनता है, जबकि March 2026 की 12 model builders वाली सरकारी list में Chariot का नाम नहीं; ये कैसे जुड़ता है, हमें मिले public records में साफ़ नहीं।"
@@ -1243,7 +1244,7 @@
         "time_range": "8:08–8:20",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          54
+          55
         ],
         "narration": [
           "आगे company करीब 70 billion parameter model और लंबे समय में trillion parameters का plan बताती है — ये plan है, fact नहीं।"
@@ -1275,7 +1276,7 @@
         "time_range": "8:20–8:35",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          55
+          56
         ],
         "narration": [
           "ये सब IndiaAI Mission का हिस्सा है, जिसे Cabinet ने 7 March 2024 को 10,371.92 crore रुपये के outlay के साथ मंज़ूर किया; target है 10,000 से ज़्यादा GPUs।"
@@ -1307,7 +1308,7 @@
         "time_range": "8:35–8:50",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          56
+          57
         ],
         "narration": [
           "25 March 2026 को सरकार ने Lok Sabha में बताया कि 12 organisations और consortia को foundation models के लिए support मिल रहा है, और 38,231 GPUs onboard हैं, औसतन 65 रुपये प्रति GPU-hour की subsidised दर पर।"
@@ -1339,7 +1340,7 @@
         "time_range": "8:50–9:05",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          57
+          58
         ],
         "narration": [
           "पर सवाल भी हैं। ThePrint के analysis के मुताबिक compute subsidy के 1,275 crore में से 1,058 crore नौ model builders को गए, और researchers और students को सिर्फ़ करीब 0.8 percent।"
@@ -1371,8 +1372,8 @@
         "time_range": "9:05–9:25",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          58,
-          59
+          59,
+          60
         ],
         "narration": [
           "IISc के प्रतोष ए.पी. कहते हैं कि GPU access नाकाफ़ी और बिखरा हुआ है; एक IIT professor का कहना है कि \"language\" पर इतना ज़ोर ठीक नहीं — language ही अकेला frontier नहीं है।",
@@ -1404,9 +1405,9 @@
         "time_range": "9:25–9:45",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          60,
           61,
-          62
+          62,
+          63
         ],
         "narration": [
           "तो मेरी राय? Chariot-1 को किसी global AI से मुकाबले की तरह देखना सही नहीं — PIB के मुताबिक ये छोटे sizes में है, phone से data centre तक के लिए।",
@@ -1442,7 +1443,7 @@
         "time_range": "9:45–10:00",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          63
+          64
         ],
         "narration": [
           "तीन सवाल याद रखिए: LLM कब और किस licence पर आएगा? Independent tests क्या कहेंगे? और data और compute की जानकारी कब मिलेगी?"
@@ -1475,8 +1476,8 @@
         "time_range": "10:00–10:15",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          64,
-          65
+          65,
+          66
         ],
         "narration": [
           "अगली बार जब आप AI से हिंदी में बात करें, तो याद रखिए — हर शब्द के पीछे tokens का हिसाब चल रहा है।",
@@ -1502,7 +1503,7 @@
         "time_range": "10:15–10:30",
         "time_note": "approximate; final timing follows the recorded voice track",
         "narration_vo_index": [
-          66
+          67
         ],
         "narration": [
           "Comment में बताइए — आप AI से किस भाषा में सबसे ज़्यादा बात करते हैं? और ऐसे ही साफ़-सुथरे AI explainers के लिए channel subscribe कर लीजिए।"
@@ -1911,32 +1912,29 @@
           "resolution": "1080x1920",
           "time_range": "0:33–0:43",
           "narration": [
-            "क्या पता नहीं? हमारी research के समय तक, यानी दिसंबर 2026 की शुरुआत तक, हमें LLM के weights, API या licence की जानकारी नहीं मिली। Training data और GPUs भी नहीं बताए गए।"
+            "क्या पता नहीं? 10 दिसंबर 2026 को Hugging Face पर Chariot-1 LLM के weights नहीं दिखे, और API या licence की जानकारी हमें नहीं मिली। Training data और GPUs भी नहीं बताए गए।"
           ],
           "claims": [
             "C9",
+            "HF-CHECK",
             "C13"
           ],
           "visual_purpose": "What is unknown",
           "script_visual_hint": "Checklist with question marks",
           "shot_type": "Vertical checklist",
-          "motion": "Question marks pop",
+          "motion": "Question marks pop for API/licence and training data/GPUs; 'LLM weights नहीं' row shows an amber dash with the date chip (no lock icon or 'CLOSED' stamp)",
           "on_screen_text": [
             {
               "at": "0:33",
-              "text": "LLM weights/API/licence: नहीं मिले (research: दिसंबर 2026 की शुरुआत)",
-              "note": "Script cell also says: replace with the live re-check date before recording"
+              "text": "Hugging Face, 10 Dec 2026: LLM weights नहीं · API/licence: जानकारी नहीं मिली"
             }
           ],
-          "source_line": "Source: Hugging Face (chariot-ai)",
+          "source_line": "Source: Hugging Face (chariot-ai, checked 10 Dec 2026)",
           "disclosure_label": null,
           "assets": [
             "G27-scorecard"
           ],
-          "caption_burn_in": true,
-          "flags": [
-            "PRODUCTION HOLD: live dated re-check of huggingface.co/chariot-ai and chariot.in/news before recording; update VO + text if changed"
-          ]
+          "caption_burn_in": true
         },
         {
           "scene_id": "S2-07",
@@ -1959,7 +1957,7 @@
             },
             {
               "at": "last 2 s",
-              "text": "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai)"
+              "text": "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai, checked 10 Dec 2026)"
             }
           ],
           "source_line": null,
@@ -2193,6 +2191,14 @@
           "caption_burn_in": true
         }
       ]
+    }
+  ],
+  "updated": "2026-12-09 (storyboard refresh for script_long v5 / script_shorts v4)",
+  "revisions": [
+    {
+      "date": "2026-12-09",
+      "by": "visual-director",
+      "change": "Synced to script_long.md v5 / script_shorts.md v4: L28 VO + 6:05 text (IndicShift wording); L34 VO now 4 lines incl. dated HF check and v5 L148 line, 7:25 text, claims + HF-CHECK, re-timed 7:15–7:42 (L35 7:42–7:50, L36 7:50–8:00); S2-06 VO + 0:33 text; S2-07 sources card. Removed all Hugging Face PRODUCTION HOLD notes/flags (resolved by owner check 10 Dec 2026, sources/hf_owner_check_20261210.md). narration_vo_index recomputed for all long-form scenes (68 VO lines)."
     }
   ]
 }

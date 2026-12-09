@@ -1,24 +1,20 @@
 {
   "status": "complete",
-  "summary": "Round 3 was a narrow fact-check of script_long.md v3 and script_shorts.md v3, covering only the v3 changelog items, and the result is PASS. Required fix D1 is done and verified. L148 now says '26 November को BharatGen ने Patram 1.5...', which matches Business Today and on-screen 7:40 and no longer implies a same-day launch with Chariot-1 (event page 25 Nov). O1 is verified: L125 'Urdu, Kashmiri और Santali की scripts बिना बदलाव के जाती हैं'. The reopened blog says 'Urdu, Kashmiri and Santali, which are not written in Brahmic scripts, pass through unchanged'. O2 is verified: L164 'PIB के मुताबिक ये छोटे sizes में है, phone से data centre तक'. The reopened PIB release gives three sizes, 10.7B/1.7B/745M, 'enabling deployment across data centres, laptops, smartphones and edge devices'. O3 is verified and is a real accuracy improvement. Blog Table 2 compares 1B models against Gemma 4 (Δ -1.03% to -5.23%) and Sarvam-105B (Δ -1.04% to -4.74%). Against the same-corpus Plain-BPE Twin the gains are only about 0.1–0.9%, so the '~1–5%' figure has to be labelled as a comparison against other companies' tokenizers. Ruling: 'Sarvam-105B' is not required for PASS, because 'Sarvam tokenizers' is not false or materially misleading. It is recommended as an optional one-word, on-screen-only fix that the Main Brain can apply in both cards. O4 ('Hype नहीं, sources।') and O6 (header tidy) are editorial and accepted. No new factual claims or new issues were introduced. I relabelled the round-2 verdict line in fact_check.md so the file ends with a single 'FACT_CHECK_RESULT: PASS' line.",
+  "summary": "Round 5 (text-match only) passes. script_long.md L148 now matches the R4-B wording word for word, including the date, punctuation and the [C9][HF-CHECK] tags. The only difference is that 'closed' uses double quotes instead of single quotes. That is typographic, matches the script's quote style, and does not change the spoken text. On-screen 7:25 adds only '(Chariot-1-ASR Realtime)'. The name matches the owner's HF record (chariot-ai/chariot-1-asr-realtime) and Chariot's own page title. The card states no licence and does not say the weights can be downloaded. The optional O8 VO change to L146 and the '· अभी open-weight नहीं' suffix were not applied, and neither is required. I compared the other script lines with the text quoted in rounds 2–4 and found them unchanged. One earlier change is visible: on-screen 6:20 now says 'Sarvam-105B'. This is the pre-authorised R3-B fix, recorded in status.json, and it is accurate. No required fixes. There are three editorial housekeeping points: the v3 and v4 changelog entries were rewritten after the fact to include the Sarvam-105B and ASR-name changes; the header still says 'Draft: v4'; and 'open-weight' is missing from the pronunciation table.",
   "artifacts": [
     "fact_check.md",
-    "reports/FACT_CHECK_fact-checker.json",
-    "script_long.md",
-    "script_shorts.md"
+    "reports/FACT_CHECK_fact-checker.json"
   ],
   "sources": [
-    "https://chariot.in/news/indic-shift/",
-    "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725",
-    "https://www.businesstoday.in/technology/story/bharatgen-launches-patram-1-5-a-made-in-india-ai-model-that-can-read-messy-handwritten-documents-569849-2026-11-26"
+    "https://huggingface.co/chariot-ai",
+    "https://chariot.in/news/introducing-chariot-1-asr-realtime/"
   ],
   "risks_or_unknowns": [
-    "Pre-recording blocker (accepted, still open): huggingface.co/chariot-ai and chariot.in/news must be re-checked live and dated before recording. L145, on-screen 7:25 and Short 2 0:33 must be updated if LLM weights, an API or a licence have appeared.",
-    "Optional, Main Brain-applicable one-word fix: change 'Sarvam' to 'Sarvam-105B' in on-screen 6:20 (script_long.md L221) and the Short 3 0:30 card. This is on-screen text only. The blog's only Sarvam baseline is the Sarvam-105B tokenizer.",
-    "Optional O7: the VO at L131 and Short 3 0:30 still does not name the baseline for '~1–5%'. Against the same-corpus Plain-BPE Twin, IndicShift's gain is only about 0.1–0.9%. This is not blocking because the line is voiced as a company claim next to the labelled card.",
-    "Upstream stale wording: research.md C21 ('On the same day') and sources/secondary_coverage.md L21 ('launched same day') still carry the same-day Patram framing that was removed from the script. research.md C6 is still outdated. brief.md 'launched 26 Nov' must not reach the SEO metadata or the description.",
-    "Business Today was not re-fetched in round 3. The Patram date relies on the round-2 live check.",
-    "DEMO-TBD stays cut unless the demo is run and recorded."
+    "There is no stored v4 copy, so 'nothing else changed' rests on a line-by-line comparison with the text quoted in rounds 2–4, not a byte-level diff.",
+    "The changelog history was edited after the fact. v3 item 4 and v4 item 2 now describe edits that rounds 3 and 4 did not see (Sarvam-105B; the ASR model name). Suggest moving both into the v5 entry.",
+    "Header L3 still says 'Draft: v4', and 'open-weight' is not in the pronunciation table. Both are editorial or TTS items, not factual ones.",
+    "The Hugging Face listing still rests only on the owner's dated observation, because huggingface.co cannot be reached from this server. The claims are dated, so they stay accurate as dated statements. If the Chariot-1 LLM is announced before publishing, the scorecard would be outdated.",
+    "Downstream artifacts are not synced yet: storyboard.json (L1115 and others), asset_manifest.json L730, metadata.json L65/L78/L86 (check L15), and voice-producer seg_07 / short2_seg_06."
   ],
-  "next_action": "Mark FACT_CHECK passed and move to PRE_PRODUCTION. If wanted, apply the one-word 'Sarvam' -> 'Sarvam-105B' edit to the two cards; no further fact-check round is needed for it. Tell seo-specialist not to use the same-day Patram wording or 'launched 26 Nov'. Keep the live, dated Hugging Face and chariot.in re-check as a gate before recording."
+  "next_action": "Mark FACT_CHECK passed for script_long.md v5. Optionally fix the housekeeping: move the Sarvam-105B and ASR-name edits into the v5 changelog entry, set the header to v5, and add 'open-weight | ओपन-वेट' to the pronunciation table. None of these needs another fact-check round. Then have visual-director sync storyboard.json and asset_manifest.json to v5 (new L148 and 7:25 text), have seo-specialist update metadata.json per R4-D, and have voice-producer regenerate seg_07 and short2_seg_06 from v5. QC should confirm all of this."
 }

@@ -1,12 +1,13 @@
 {
   "status": "complete",
-  "summary": "SCRIPT revision 2 (v3) applied the one required fix from fact_check.md round 2 and the optional items O1, O2, O3, O4 and O6 that the Main Brain requested. O5 was skipped as instructed. No new factual claims were added. REQUIRED: in the long-form scorecard Patram line, 'उसी दिन BharatGen ने' became '26 November को BharatGen ने', so the script no longer implies that Patram 1.5 and Chariot-1 launched on the same day. O1: the IndicShift line now says 'Urdu, Kashmiri और Santali की scripts बिना बदलाव के जाती हैं' instead of the loose 'Urdu जैसी बाकी scripts'. O2: the balanced-take line now attributes sizes and deployment to PIB ('PIB के मुताबिक ये छोटे sizes में है, phone से data centre तक के लिए'). O3: long-form on-screen 6:20 and the Short 3 0:30 card now say what the ~1–5% bits-per-byte figure is measured against ('vs Gemma 4 / Sarvam tokenizers'). O4: Short 2 0:43 now reads 'Hype नहीं, sources।'. O6: the header brief-rules sentence is joined back together and the production note stands on its own line. Draft labels in both files are now v3. A v3 changelog entry was appended to script_long.md section 8, and a v3 note was added to script_shorts.md. A grep confirmed the old phrases now appear only inside changelog text.",
+  "summary": "SCRIPT update v4 applies the owner's live Hugging Face check from sources/hf_owner_check_20261210.md. This was new evidence, not a fact-check failure. Long-form scorecard 7:15: the API, app and licence of the Chariot-1 LLM stay 'जानकारी नहीं मिली' [C9]. A new dated VO line says that on 10 Dec 2026 Hugging Face listed two tokenizers and one speech-recognition (ASR) model, but no Chariot-1 LLM weights [C9][HF-CHECK]. No licence is stated for the ASR model. On-screen 7:25 now gives the 10 Dec 2026 check result. IndicShift VO (former L130) and on-screen 6:05 now say 'IndicShift ... tokenizer है, पूरा model नहीं', so they no longer clash with the ASR listing. Short 2 0:33 VO and card use the 10 Dec 2026 check date, and the Short 2 sources card says 'Hugging Face (chariot-ai, checked 10 Dec 2026)'. All three PRODUCTION NOTEs (long-form header, inline scorecard, Shorts header) and the 'replace with live re-check' notes were replaced with one-line notes citing sources/hf_owner_check_20261210.md. Draft labels are now v4, and v4 changelog entries were added in script_long.md section 8 and the script_shorts.md notes. A grep confirmed the old wording now appears only in changelog text. Nothing else was changed.",
   "artifacts": [
     "script_long.md",
     "script_shorts.md",
     "reports/SCRIPT_scriptwriter.json"
   ],
   "sources": [
+    "https://huggingface.co/chariot-ai",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=2012355",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=2245063",
@@ -16,7 +17,6 @@
     "https://chariot.in/news/introducing-chariot-1-asr-realtime/",
     "https://chariot.in/news/indic-shift/",
     "https://github.com/Chariot-AI/indic-shift",
-    "https://huggingface.co/chariot-ai",
     "https://huggingface.co/chariot-ai/indic-shift-262k",
     "https://inc42.com/buzz/indiaai-mission-backed-chariot-ai-unveils-11-bn-parameter-llm-speech-models/",
     "https://www.varindia.com/news/chariot-launches-indiaai-backed-language-and-speech-models",
@@ -31,12 +31,13 @@
     "https://arxiv.org/html/2511.03237v1"
   ],
   "risks_or_unknowns": [
-    "The O3 baseline wording 'vs Gemma 4 / Sarvam tokenizers' follows fact_check.md's reading of blog Table 2, where the comparisons are against Gemma 4 and Sarvam-105B. The fact-checker should confirm that 'Sarvam' is precise enough or whether the card should say 'Sarvam-105B'.",
-    "Pre-recording blocker still open: the Hugging Face and chariot.in/news 'not found' line rests on cached evidence (latest 3 Dec 2026). It must be re-checked live and dated before recording, and long-form L145, on-screen 7:25 and Short 2 0:33 must be updated if anything has changed.",
-    "O5 items were intentionally not applied, per the Main Brain: Krishnan 'launch का उद्घाटन', the exact 'frontier speech research lab' quote, the MoE analogy caveat, the 22-language/o200k qualifier for 2.5x and 1.73, '(कुछ high-end GPUs को छोड़कर)', 'ThePrint 8 October तक', and 'निर्भर नहीं रह सकता'.",
-    "[DEMO-TBD] token demo is still not run; the fallback stands.",
-    "Runtime is still a hand estimate (about 10:30). The v3 changes are length-neutral to within a few words, so voice-producer should measure the actual duration.",
-    "Upstream: research.md C6 is outdated, and brief.md's 'launched 26 Nov' must not be reused in SEO metadata."
+    "[HF-CHECK] is an owner observation, not a research.md claim ID. research.md C9 still describes the older cached evidence. The Main Brain or researcher may want to add the owner check to research.md or the C9 notes so the fact-checker can trace it. The scriptwriter did not edit research.md.",
+    "The owner check did not record chariot.in/news (see hf_owner_check_20261210.md). The script does not claim anything about chariot.in/news. 'API/app/licence: जानकारी नहीं मिली' still rests on earlier research, which is fine for a statement that something was not found, but chariot.in/news has not been re-checked live.",
+    "The ASR model's licence is unknown and is not stated anywhere in the script.",
+    "Scorecard line 'इसका मतलब ये नहीं कि model closed है' was left unchanged as instructed. Now that LLM weights are confirmed unpublished as of 10 Dec, the fact-checker may judge whether 'closed' still reads correctly (it refers to licence and status, not weights).",
+    "Downstream artifacts derived from v3 are now stale: narration/narration_long.txt, narration/narration_short_2.txt, the tts_input segments covering the scorecard and the IndicShift line, storyboard.json on-screen text (6:05, 7:25, Short 2 0:33 and sources card), and possibly metadata.json. Their owners need to regenerate them.",
+    "The long-form runtime grows by about 15 spoken words (about 6 s). Short 2's length is about the same.",
+    "Still open from earlier: the [DEMO-TBD] token demo has not been run, and the O5 items were intentionally left unchanged."
   ],
-  "next_action": "Re-run fact-checker (round 3) on script_long.md v3 and script_shorts.md v3, focusing on the v3 changelog in script_long.md section 8. If cleared, move to PRE_PRODUCTION, but keep the live, dated Hugging Face and chariot.in/news re-check as a blocker before recording."
+  "next_action": "Run the fact-checker on the v4 changes only (script_long.md section 8 v4 entry, Short 2 0:33). Then send the updated lines to voice-producer and visual-director (and seo-specialist, if the metadata mentions Hugging Face availability) to regenerate the affected narration segments and on-screen text."
 }

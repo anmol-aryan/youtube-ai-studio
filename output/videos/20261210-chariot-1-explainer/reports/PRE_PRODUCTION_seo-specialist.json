@@ -1,11 +1,12 @@
 {
   "status": "complete",
-  "summary": "Draft SEO metadata written to metadata.json from script_long.md v3, script_shorts.md v3 (fact_check round 3 PASS), research.md and config/channel.json. It has 5 Hinglish title options. The recommended title is 'Chariot-1 क्या है? हिंदी के tokens अक्सर महँगे क्यों पड़ते हैं' (about 58 chars). The Hinglish description has a summary, a company-claims and availability caveat, 10 provisional chapters taken from the script scene timestamps, 14 primary or key source URLs from research.md, a synthetic TTS voice disclosure and a stock-credit placeholder. It also has 15 tags, 3 hashtags, category 28, defaultLanguage hi, a pinned-comment draft carrying the remaining secondary sources, and a title and description for each of the 3 Shorts. Fact-check rules are applied: 26 Nov is used only as the PIB release date and the 25 Nov event-page date is stated, there is no same-day Patram framing, all Chariot numbers are called company claims, LLM availability is worded as not found during research (early Dec 2026), and there is no rival or superiority framing. All chapters are marked provisional: true.",
+  "summary": "Metadata refresh (v2) of metadata.json. It syncs every LLM-availability and Hugging Face mention with sources/hf_owner_check_20261210.md and script_long.md v5 L146/L148. (1) Long-form description: the old 'research के समय (दिसंबर 2026 की शुरुआत)' sentence is replaced with dated wording. On 10 Dec 2026, Hugging Face listed two IndicShift tokenizers and Chariot-1-ASR Realtime but no Chariot-1 LLM weights, so as of 10 Dec 2026 the LLM is not open-weight, and we found no company statement on a future release. LLM API and licence are still 'जानकारी नहीं मिली'. A source line 'Chariot on Hugging Face (checked 10 Dec 2026)' was added. (2) Pinned comment: added a dated availability paragraph with the same wording and dated the Hugging Face source link. (3) Short 2 description: now uses the same dated wording and cites both PIB and Hugging Face (checked 10 Dec 2026). The LLM is never called closed, proprietary or permanently unavailable, and no licence is given for the ASR model. To offset the added length, Ahia et al. and Rana et al. moved from the description to the pinned comment. Titles, tags, hashtags, chapters, category and language are unchanged. The PIB 26 Nov release-date framing (with the 25 Nov event-page date stated) and the attribution of company claims are kept. compliance_checks, draft note, length note and pre_upload_todo are updated.",
   "artifacts": [
     "metadata.json",
     "reports/PRE_PRODUCTION_seo-specialist.json"
   ],
   "sources": [
+    "https://huggingface.co/chariot-ai",
     "https://pib.gov.in/PressReleasePage.aspx?PRID=2341725",
     "https://chariot.in/chariot-one/",
     "https://chariot.in/news/indic-shift/",
@@ -23,17 +24,14 @@
     "https://theprint.in/tech/indiaai-mission-9-model-builders-get-rs-1058-cr-of-govts-compute-subsidy-researchers-only-rs-10-cr/3076401/",
     "https://www.businesstoday.in/technology/story/bharatgen-launches-patram-1-5-a-made-in-india-ai-model-that-can-read-messy-handwritten-documents-569849-2026-11-26",
     "https://inc42.com/buzz/indiaai-mission-backed-chariot-ai-unveils-11-bn-parameter-llm-speech-models/",
-    "https://www.varindia.com/news/chariot-launches-indiaai-backed-language-and-speech-models",
-    "https://huggingface.co/chariot-ai"
+    "https://www.varindia.com/news/chariot-launches-indiaai-backed-language-and-speech-models"
   ],
   "risks_or_unknowns": [
-    "Chapter timestamps come from the script and are not verified against a render. They will shift if the DEMO-TBD lines are cut and with real TTS pacing, so they must be re-timed after EDIT.",
-    "The description length is a manual estimate of about 2,300-2,450 characters (no shell tool was available to count). If the filled stock credits push it past 2,500, move Ahia et al. and Rana et al. to the pinned comment.",
-    "The LLM-availability sentence (long-form and Short 2 descriptions) depends on the open pre-recording live re-check of huggingface.co/chariot-ai and chariot.in/news. Update it to match the final VO and check date.",
-    "I did not re-fetch the source URLs. They are copied from research.md and fact_check.md (accessed 2026-12-09/10).",
-    "Stock footage credits are a placeholder until the asset log exists.",
-    "Whether YouTube's altered/synthetic content setting is required for TTS-only narration is a publishing-manager or owner decision. The description discloses the synthetic voice either way.",
-    "The Short titles assume the Shorts are published as they appear in script_shorts.md v3. Revisit if video-editor changes the cuts."
+    "The Hugging Face status rests only on the owner's manual check (10 Dec 2026, about 05:00 IST). I did not re-fetch it. The owner's note says chariot.in/news was not checked for an LLM availability announcement, so 'company का बयान हमें नहीं मिला' covers only what we looked at.",
+    "The new long-form description length is a manual estimate of about 2,450-2,650 characters and may exceed the 2,500 soft target (YouTube's limit is 5,000). QC must count it exactly after stock credits are filled. If trimming is needed, move Bommasani et al. and Mixtral to the pinned comment next, and keep the availability and disclosure text.",
+    "Short 2's VO (script_shorts.md v4, 0:33) says only that weights were not seen on 10 Dec 2026. The Short 2 description adds the L148 'not open-weight as of 10 Dec 2026; no company statement on future release' sentence. This goes slightly beyond the Short's narration but is consistent with it. Fact-checker or QC may confirm.",
+    "I could not confirm here whether fact_check Round 4 cleared script v5 overall. I relied on the Main Brain's instruction and the v5 changelog.",
+    "Chapter timestamps are still provisional (script-based) until EDIT. Stock credits are still a placeholder."
   ],
-  "next_action": "Main Brain: accept metadata.json as the PRE_PRODUCTION draft. After EDIT, send seo-specialist the final render durations to re-time the chapters (set provisional=false), fill the stock credits, sync the LLM-availability wording with the live re-check result, and verify the exact description length before QC."
+  "next_action": "Main Brain: accept metadata.json v2. Have fact-checker or QC confirm that the Short 2 description wording is acceptable. After EDIT, send seo-specialist the render durations to re-time chapters, fill the stock credits and verify the exact description length. If a newer Hugging Face or chariot.in/news check shows a change before upload, update the long-form description, pinned comment and Short 2 description with the new date."
 }
