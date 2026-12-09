@@ -1,0 +1,38 @@
+# Secrets: never commit
+.env
+.env.*
+!.env.example
+client_secrets.json
+client_secret*.json
+token.json
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Generated media (large). Text records stay tracked; see README.
+output/**/*.mp4
+output/**/*.mov
+output/**/*.wav
+output/**/*.mp3
+output/**/*.m4a
+output/**/*.png
+output/**/*.jpg
+output/**/*.jpeg
+output/**/*.webm
+output/**/visuals/
+output/**/narration/
+output/**/music/
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+*.log
+
+# Claude Code local settings
+.claude/settings.local.json
