@@ -5,7 +5,6 @@
   "created": "2026-12-09",
   "download_policy": "No downloads in PRE_PRODUCTION (no API keys yet). At ASSET_CREATION fill provider_page_url, author, licence_name, download_date and local_path for every stock item and set status to 'downloaded'; keep originals, never delete source assets.",
   "licence_references": {
-    "pexels": "https://www.pexels.com/license/",
     "pixabay": "https://pixabay.com/service/license-summary/",
     "noto_fonts": "SIL Open Font License 1.1 (Noto fonts, Google Fonts / notofonts GitHub)"
   },
@@ -1193,10 +1192,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "server room blue light",
@@ -1216,7 +1214,7 @@
         "Must not look like a specific company's office, event or product",
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1230,10 +1228,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "new delhi city aerial",
@@ -1254,7 +1251,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "Do not use footage that shows Bharat Mandapam or an event, so it is not mistaken for the launch"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1268,10 +1265,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "new delhi city aerial vertical",
@@ -1292,7 +1288,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "Do not use footage that shows Bharat Mandapam or an event"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1306,10 +1302,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "construction foundation concrete pour",
@@ -1330,7 +1325,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "No identifiable workers' faces; no construction company branding/hoardings"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1344,10 +1339,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "keyboard typing close up",
@@ -1368,7 +1362,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "Keyboard must not show brand logo; no readable screen"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1382,10 +1376,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "code on screen dark",
@@ -1406,7 +1399,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "Code must be generic and unreadable after blur; no IDE/vendor branding"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1420,10 +1413,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "studio microphone close up",
@@ -1444,7 +1436,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "No microphone brand logo visible; no person speaking"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1458,10 +1450,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "person wearing headphones back view",
@@ -1482,7 +1473,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "No face; no visible app or device screen"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1496,10 +1487,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "server rack lights",
@@ -1520,7 +1510,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "No GPU/vendor brand names or logos (e.g. no visible maker logos on cards/chips)"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1534,10 +1524,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "students studying laptop library",
@@ -1558,7 +1547,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "No identifiable faces after blur; must not suggest these are the researchers quoted or a specific institution"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1572,10 +1561,9 @@
     },
     {
       "type": "stock_video",
-      "provider": "pexels",
+      "provider": "pixabay",
       "fallback_provider": "pixabay",
       "provider_priority": [
-        "pexels",
         "pixabay"
       ],
       "search_query": "people using smartphone street india",
@@ -1596,7 +1584,7 @@
         "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
         "Wide or mid shots; no close-up identifiable faces; phone screens not readable; nothing implying the people use Chariot or any AI app"
       ],
-      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "licence_requirement": "Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
       "provider_page_url": null,
       "author": null,
       "licence_name": null,
@@ -1615,6 +1603,11 @@
       "date": "2026-12-09",
       "by": "visual-director",
       "change": "G27-scorecard: removed PRODUCTION HOLD, new build spec and exact 7:25 / S2-06 text from script v5/v4 (HF check 10 Dec 2026). G24-opensource-card: exact 6:05 text. G37-sources-card: exact Shorts sources text (Short 2 now 'checked 10 Dec 2026'). No downloads; counts unchanged."
+    },
+    {
+      "date": "2026-12-10",
+      "by": "Main Brain",
+      "change": "Pexels paused new API keys; all stock providers switched to Pixabay only. Pexels fallback notes are obsolete."
     }
   ]
 }

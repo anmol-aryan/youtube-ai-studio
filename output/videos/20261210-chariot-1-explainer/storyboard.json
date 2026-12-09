@@ -15,7 +15,7 @@
   "asset_manifest": "asset_manifest.json",
   "global_rules": [
     "Narration and on-screen text are parsed verbatim from script_long.md v5 and script_shorts.md v4; do not edit wording in the edit — send changes back to the scriptwriter.",
-    "Only free stock (Pexels, Pixabay) and original graphics. No AI-generated imagery (config visuals.ai_generation=false). No company footage, screenshots or logos (Chariot, PIB/GoI emblem, OpenAI, Google, Meta, Mistral, ElevenLabs, BharatGen, ThePrint, GitHub, Hugging Face).",
+    "Only free stock (Pixabay) and original graphics. No AI-generated imagery (config visuals.ai_generation=false). No company footage, screenshots or logos (Chariot, PIB/GoI emblem, OpenAI, Google, Meta, Mistral, ElevenLabs, BharatGen, ThePrint, GitHub, Hugging Face).",
     "Stock never stands in for Chariot's systems, the launch event or any named person. Every stock shot in a Chariot-context scene carries its disclosure_label.",
     "Every Chariot-sourced number is on screen with the COMPANY CLAIM stamp (G22) and 'Source: Chariot (company claim)'.",
     "Illustrative token splits are labelled 'Illustration — not a measurement' until the DEMO-TBD run exists.",
