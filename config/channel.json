@@ -1,0 +1,43 @@
+{
+  "channel_name": "YouTube AI Studio",
+  "niche": [
+    "AI",
+    "technology",
+    "future",
+    "robotics",
+    "science"
+  ],
+  "primary_language": "Hindi",
+  "secondary_language": "Hinglish",
+  "audience": "Hindi-speaking curious general audience",
+  "tone": [
+    "curious",
+    "cinematic",
+    "credible",
+    "accessible"
+  ],
+  "formats": {
+    "long_form": {
+      "enabled": true,
+      "target_minutes": 10,
+      "aspect_ratio": "16:9"
+    },
+    "shorts": {
+      "enabled": true,
+      "target_seconds": 45,
+      "aspect_ratio": "9:16"
+    }
+  },
+  "publishing": {
+    "default_privacy": "private",
+    "public_publish_requires_explicit_configuration": true
+  },
+  "brand": {
+    "primary_colors": [
+      "deep navy",
+      "electric blue",
+      "white"
+    ],
+    "thumbnail_text_max_words": 5
+  }
+}
