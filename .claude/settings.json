@@ -1,0 +1,40 @@
+{
+  "permissions": {
+    "deny": [
+      "Read(./.env)",
+      "Read(./.env.*)",
+      "Read(./client_secrets.json)",
+      "Read(./client_secret*.json)",
+      "Read(./token.json)",
+      "Edit(./.env)",
+      "Edit(./token.json)",
+      "Edit(./client_secrets.json)",
+      "Bash(cat .env*)",
+      "Bash(cat ./.env*)",
+      "Bash(cat token.json)",
+      "Bash(cat client_secret*)",
+      "Bash(printenv*)",
+      "Bash(env)"
+    ],
+    "allow": [
+      "Read(./.env.example)"
+    ],
+    "ask": [
+      "Bash(python scripts/youtube_upload.py:*)",
+      "Bash(python3 scripts/youtube_upload.py:*)"
+    ]
+  },
+  "hooks": {
+    "PreToolUse": [
+      {
+        "matcher": "Bash",
+        "hooks": [
+          {
+            "type": "command",
+            "command": "python3 \"$CLAUDE_PROJECT_DIR/scripts/hooks/upload_gate.py\""
+          }
+        ]
+      }
+    ]
+  }
+}

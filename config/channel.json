@@ -39,5 +39,28 @@
       "white"
     ],
     "thumbnail_text_max_words": 5
+  },
+  "budget": {
+    "monthly_usd": 0,
+    "free_tools_only": true
+  },
+  "providers": {
+    "tts": {
+      "primary": "edge-tts",
+      "primary_voice": "hi-IN-MadhurNeural",
+      "optional": "elevenlabs",
+      "notes": "ElevenLabs free plan has no commercial licence and requires attribution in the title; do not use it on monetized videos without a paid plan."
+    },
+    "visuals": {
+      "stock": [
+        "pexels",
+        "pixabay"
+      ],
+      "ai_generation": false
+    },
+    "shorts": {
+      "owner": "video-editor",
+      "source": "cut from each approved long-form video"
+    }
   }
 }

@@ -84,3 +84,14 @@ Subagents coordinate work, but they do not automatically provide external capabi
 - Set spending limits/alerts on paid providers.
 - Keep a kill switch: set `PUBLISHING_MODE=private` and revoke OAuth access if needed.
 - Review YouTube policies, music/stock licences and AI disclosure obligations applicable to each upload.
+
+## 8. Free provider setup (budget 0)
+- **Voice:** `pip install edge-tts`, then e.g. `edge-tts --voice hi-IN-MadhurNeural --text "नमस्ते" --write-media test.mp3`. Edge TTS is an unofficial client for Microsoft Edge's read-aloud service: free and keyless, but not an official API, so it can break and its commercial terms are unclear. Review before monetizing.
+- **ElevenLabs (optional):** the free plan has no commercial licence and requires "elevenlabs.io" in the video title (https://elevenlabs.io/docs/help-center/legal/can-i-publish-the-content-i-generate-on-the-platform). Do not use it on monetized videos without a paid plan.
+- **Stock visuals:** create free API keys at Pexels and Pixabay and put them in `.env`. Record every asset's source URL and licence in `asset_manifest.json`.
+- **Shorts:** the video-editor agent cuts 9:16 Shorts from each approved long-form video.
+
+## 9. Safety rails in this repo
+- `.gitignore` keeps `.env`, OAuth files and large media out of Git.
+- `.claude/settings.json` denies agents reading secrets and asks before any upload command.
+- `scripts/hooks/upload_gate.py` blocks real uploads unless the video folder's `qc_report.md` contains `QC_RESULT: PASS`.
