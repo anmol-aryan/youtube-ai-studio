@@ -1,0 +1,1598 @@
+{
+  "video_id": "20261210-chariot-1-explainer",
+  "stage": "PRE_PRODUCTION",
+  "owner": "visual-director",
+  "created": "2026-12-09",
+  "download_policy": "No downloads in PRE_PRODUCTION (no API keys yet). At ASSET_CREATION fill provider_page_url, author, licence_name, download_date and local_path for every stock item and set status to 'downloaded'; keep originals, never delete source assets.",
+  "licence_references": {
+    "pexels": "https://www.pexels.com/license/",
+    "pixabay": "https://pixabay.com/service/license-summary/",
+    "noto_fonts": "SIL Open Font License 1.1 (Noto fonts, Google Fonts / notofonts GitHub)"
+  },
+  "fonts_required": [
+    "Noto Nastaliq Urdu",
+    "Noto Sans",
+    "Noto Sans Bengali",
+    "Noto Sans Devanagari",
+    "Noto Sans Gujarati",
+    "Noto Sans Gurmukhi",
+    "Noto Sans Kannada",
+    "Noto Sans Malayalam",
+    "Noto Sans Mono",
+    "Noto Sans Oriya",
+    "Noto Sans Tamil",
+    "Noto Sans Telugu"
+  ],
+  "fonts_installed_check_2026-12-09": "No Noto Indic fonts found via fc-list on this machine; install before ASSET_CREATION.",
+  "counts": {
+    "total": 54,
+    "stock_video": 11,
+    "stock_image": 0,
+    "original_graphic": 34,
+    "text_card": 9
+  },
+  "assets": [
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Black-to-navy open. The sentence 'भारत कई भाषाओं का देश है।' (DEMO spec HI string) types on in white Noto Sans Devanagari Bold, 72px (16:9) / 84px (9:16), 2-frame per character. Then it breaks into rounded-rectangle 'token' blocks filled from the token palette (TOK-1..TOK-6). Block boundaries are ILLUSTRATIVE ONLY (not a tokenizer output) until DEMO-TBD is run. End frame: blocks hold, slight 2% scale breathing. Reverse version (blocks re-forming into the sentence) for L45 and Short 1 end.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustration — not a measurement",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "framing; C25-C28 context, no numbers"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G01-token-split",
+      "status": "planned",
+      "used_in_scenes": [
+        "L01",
+        "L45",
+        "S1-01",
+        "S1-07"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Three equal cards slide in left-to-right (6-frame stagger): rupee-coin icon / speedometer icon / memory-chip icon, simple line icons drawn in-house (2px electric-blue stroke). The on-screen line sits above the cards.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C24",
+        "C25"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G02-tokens-triad",
+      "status": "planned",
+      "used_in_scenes": [
+        "L02"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Recreated text card (NOT a screenshot, no PIB/GoI emblem or logo). Navy panel, thin electric-blue left rule, headline text in white. Small source line bottom-left.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C1"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G03-pib-textcard",
+      "status": "planned",
+      "used_in_scenes": [
+        "L05"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Minimal outline map of India's NCR region drawn in-house (simplified shapes, no third-party map tiles), two pins: 'New Delhi' (Bharat Mandapam, venue per PIB) and 'Noida' (company HQ). Pins drop with 8-frame ease-out. Map is schematic, not to scale; label the map corner 'Schematic map'. Use only the names in the on-screen text/VO; no company logo.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Schematic map",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C1",
+        "C2",
+        "C14"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G04-map-pin",
+      "status": "planned",
+      "used_in_scenes": [
+        "L06",
+        "S2-03"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Grid of 11 equal rounded squares (each = ~1B parameters, schematic). A token dot enters from left; 4 squares light up electric blue, 7 stay dim navy. Caption is the on-screen text. Label 'Illustrative diagram'. Do not depict Chariot's real expert count/routing (unknown).",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustrative diagram",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C3"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G05-moe-active",
+      "status": "planned",
+      "used_in_scenes": [
+        "L08",
+        "S2-04"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Three-step ladder: 10.7B (server-rack line icon), 1.7B (laptop line icon), 745M (phone line icon). Icons drawn in-house, generic, no brand shapes (no notch/apple-like silhouettes). Bars scale proportionally to parameter count with a log note if needed ('log scale' small text if log). Steps build up one by one.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C3"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G06-size-ladder",
+      "status": "planned",
+      "used_in_scenes": [
+        "L09",
+        "S2-04"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Chips for each language in its own script, each chip typeset in the matching Noto Sans family (Devanagari, Bengali, Tamil, Telugu, Kannada, Malayalam, Gujarati, Gurmukhi, Oriya + Latin for English). Chips pop in row by row. Second state (1:45): toggle header 'PIB: 10' -> 'Company website: 11' with an extra 'Urdu' chip outlined (dashed) to show it is the company-site addition (Urdu chip uses Noto Nastaliq Urdu or Noto Naskh Arabic). Never show both counts as settled; both labels visible with source attribution.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans Bengali",
+        "Noto Sans Tamil",
+        "Noto Sans Telugu",
+        "Noto Sans Kannada",
+        "Noto Sans Malayalam",
+        "Noto Sans Gujarati",
+        "Noto Sans Gurmukhi",
+        "Noto Sans Oriya",
+        "Noto Nastaliq Urdu",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C4"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G07-language-chips",
+      "status": "planned",
+      "used_in_scenes": [
+        "L10",
+        "S2-05"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Flat isometric diagram: a wide foundation slab labelled 'Foundation model' (white) and several different small buildings rising on top (no labels other than generic shapes). Shows 'others build on it'. Overlays stock clip LF-SV03 at 40% opacity or stands alone.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C22"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G08-foundation-building",
+      "status": "planned",
+      "used_in_scenes": [
+        "L11"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Same foundation slab from G08; one building labelled 'Speech recognition' grows from it with a small red 'COMPANY CLAIM' stamp. Source line 'Source: Chariot (company claim)'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C11"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G09-post-train-branch",
+      "status": "planned",
+      "used_in_scenes": [
+        "L12"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Analogy animation: a 'Reception' desk (router) and 6 department doors (experts). Patient dots (tokens) arrive and each is sent to 2 doors only. Flat line art, no real hospital, no people faces (simple pictograms). Corner label 'Analogy'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": "Analogy",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C23 (concept)"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G10-hospital-router",
+      "status": "planned",
+      "used_in_scenes": [
+        "L13"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Horizontal bar: full bar 47B (dim navy outline), filled portion 13B (electric blue). No Mistral AI logo. Source line 'Source: Mixtral paper (Jiang et al., 2024)'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C23"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G11-mixtral-bar",
+      "status": "planned",
+      "used_in_scenes": [
+        "L14"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Neutral text card for caveats/unknowns: navy panel, amber left rule, white text, optional small question-mark glyph. Reused for 3:10, 6:15, 7:55, 9:50.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": null,
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G12-question-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "L07",
+        "L15",
+        "L26",
+        "L29",
+        "L30",
+        "L31",
+        "L44",
+        "S3-03"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "The English word 'unbelievable' and the Hindi word 'भाषाओं' each split into 2-4 coloured blocks, with a third example of a single character block, to explain 'whole word / part of word / single character'. Splits are ILLUSTRATIVE (not tokenizer output).",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustration — not a measurement",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C24 (concept)"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G13-word-split",
+      "status": "planned",
+      "used_in_scenes": [
+        "L16",
+        "S1-02"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "The string 'toke' style example: four character boxes bracketed into one token block, with '≈' sign; then a small API meter icon (generic, no OpenAI logo) ticking per token for the 'bill' line.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C24"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G14-chars-per-token",
+      "status": "planned",
+      "used_in_scenes": [
+        "L17"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "A fixed-width 'context window' frame filling with blocks: English row fits more text, Hindi row fills sooner (schematic, no numbers) plus a small hourglass icon for latency. Label 'Illustration — not a measurement'.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustration — not a measurement",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C25 (concept)"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G15-context-window",
+      "status": "planned",
+      "used_in_scenes": [
+        "L18",
+        "S1-05"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Two bars: baseline '1x' and worst-case 'up to 15x'. Second bar animates to 15x length. Tag 'worst case' in amber attached to the long bar. No Hindi bar. Source line 'Source: Petrov et al., NeurIPS 2023'.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C25"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G16-15x-bar",
+      "status": "planned",
+      "used_in_scenes": [
+        "L19",
+        "S1-04"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Text card with the Odia sample word typeset in Noto Sans Oriya (any common Odia word, e.g. 'ଭାଷା', used only as a visual; not claimed as the measured word) and the on-screen text. No Meta or Krutrim logos. Source line 'Source: Krutrim AI research'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Oriya",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C28"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G17-odia-fertility",
+      "status": "planned",
+      "used_in_scenes": [
+        "L21"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "CONDITIONAL. Variant A (only if DEMO-TBD was run and recorded): split screen, left EN 'India is a country of many languages.' right HI 'भारत कई भाषाओं का देश है।', each tokenised with the recorded split for each tool/encoding (tiktoken cl100k_base, o200k_base, IndicShift indic-shift-262k), counts from the run log only, footer 'हमारा test · [date] · [tool + version]' filled from the log. Variant B (fallback, default until run): same layout with coloured blocks but NO counts, and label 'Illustration — not a measurement'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": "Illustration — not a measurement (variant B)",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans",
+        "Noto Sans Mono"
+      ],
+      "data_source_claims": [
+        "DEMO-TBD"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G18-demo-splitscreen",
+      "status": "planned",
+      "used_in_scenes": [
+        "L22"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Text card: '22' official-languages grid icon (22 small squares) beside the on-screen text. No ranking chart (exact per-model figures not in script). Source line 'Source: Tamang & Bora, 2024'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C27",
+        "C28"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G19-study-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "L23"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Four large letters side by side: भ (Noto Sans Devanagari), ભ (Noto Sans Gujarati), ଭ (Noto Sans Oriya), భ (Noto Sans Telugu), white, 220px (16:9) / 260px (9:16 stacked 2x2). Small script names under each in Mist grey: Devanagari, Gujarati, Odia, Telugu.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans Gujarati",
+        "Noto Sans Oriya",
+        "Noto Sans Telugu",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C6"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G20-bha-letters",
+      "status": "planned",
+      "used_in_scenes": [
+        "L24",
+        "S3-01",
+        "S3-07"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "The four letters from G20 slide to centre and merge into one glowing electric-blue circle 'atom' (labelled 'bha' in Latin, phonetic unit), hold 1 s, then split back into the four letters (two-way arrow = reversible). Label 'Illustrative diagram — company's described method'. Then counters for the 5:25/5:30 on-screen text.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustrative diagram",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans Gujarati",
+        "Noto Sans Oriya",
+        "Noto Sans Telugu",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C6"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G21-atom-morph",
+      "status": "planned",
+      "used_in_scenes": [
+        "L25",
+        "S3-02"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Reusable red 'COMPANY CLAIM' stamp (Claim Red #E5484D outline + text, rotated -4°, 10-frame stamp-in with 105%->100% scale). Must appear on screen for the entire time any Chariot-sourced number is visible. Transparent PNG sequence / ProRes 4444 alpha.",
+      "variants": [
+        "16:9 overlay",
+        "9:16 overlay"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C5",
+        "C6",
+        "C8",
+        "C11"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G22-claim-stamp",
+      "status": "planned",
+      "used_in_scenes": [
+        "L12",
+        "L26",
+        "L27",
+        "L29",
+        "L30",
+        "L31",
+        "L32",
+        "L43",
+        "S3-03",
+        "S3-05"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Three horizontal bars, tokens/word: IndicShift 1.73, Gemma 4 3.38, Llama 3.1 8.55 (values exactly as on-screen text). No Google/Meta logos. G22 stamp always visible. Source line 'Source: Chariot (company claim)'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C6"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G23-fertility-bars",
+      "status": "planned",
+      "used_in_scenes": [
+        "L27"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Recreated text card (no GitHub/Hugging Face logos, no screenshots). Line icons: generic code-brackets and generic box. Source line 'Source: GitHub Chariot-AI/indic-shift'.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C7"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G24-opensource-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "L28",
+        "S3-06"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Small range bar '~1–5%' on a 0–100% axis to show visually that the gain is small; G22 stamp visible. Source line 'Source: Chariot (company claim)'.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C6"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G25-bpb-small-bar",
+      "status": "planned",
+      "used_in_scenes": [
+        "L29",
+        "S3-05"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Pipeline: waveform -> 'ASR' box (generic) -> text line; the recognised text is compared with the original, wrong characters highlighted in red; small counter 'errors / characters'. Example text is a generic Hindi sentence written by us, clearly schematic. Then bars 7.60% vs 8.00% (Chariot vs ElevenLabs v3, no logos) with G22 stamp and the 6:58 caveat line.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": "Illustrative diagram",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C5",
+        "C11"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G26-cer-pipeline",
+      "status": "planned",
+      "used_in_scenes": [
+        "L32"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Two-column board 'पता है' (electric blue ticks) / 'पता नहीं' (amber question marks). Rows only from VO: launch, sizes, tokenizer open / LLM weights, public API, app, licence, training data, GPUs, compute. The 7:25 text is a PRODUCTION HOLD item: update after the live re-check.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C1",
+        "C3",
+        "C7",
+        "C9",
+        "C13"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G27-scorecard",
+      "status": "planned",
+      "used_in_scenes": [
+        "L34",
+        "S2-06"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Comparison text card (no BharatGen/IIT logos). Source line 'Source: Business Today'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C21"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G28-patram-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "L35"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Two calendar chips side by side: 'Event page: 25 Nov' and 'PIB release: 26 Nov', neither marked correct. Then a list-check icon for the '12 model builders' line (no names listed on screen).",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C1",
+        "C2",
+        "C18"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G29-date-chips",
+      "status": "planned",
+      "used_in_scenes": [
+        "L36",
+        "L37"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Amber 'Plan, fact नहीं' stamp style over a ghosted, dashed-outline staircase toward '~70B' and 'trillion' (dashed = not real yet). Source line 'Source: Chariot (company plan)'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C15"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G30-plan-stamp",
+      "status": "planned",
+      "used_in_scenes": [
+        "L38"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Counter rolls up to ₹10,371.92 crore (exact), date tag 'Cabinet, 7 Mar 2024'. No Government emblem. Source line 'Source: PIB'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C17"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G31-rupee-counter",
+      "status": "planned",
+      "used_in_scenes": [
+        "L39"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Abstract grid of small chip squares filling up (schematic, 1 square != 1 GPU; label 'schematic'), with the on-screen text. Over blurred stock LF-SV08 at 30% opacity. Source line 'Source: PIB (Lok Sabha reply)'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": "Schematic",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C18"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G32-gpu-grid",
+      "status": "planned",
+      "used_in_scenes": [
+        "L40"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Single 100% stacked bar of ₹1,275 cr: ₹1,058 cr segment (electric blue, '9 model builders'), ₹10.14 cr segment (amber, 0.8%, enlarged call-out because it is too thin to see), remainder grey unlabeled 'other'. Aggregate only; NO per-company figures (brief rule). No ThePrint logo. Source line 'Source: ThePrint analysis'.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C19"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G33-subsidy-splitbar",
+      "status": "planned",
+      "used_in_scenes": [
+        "L41"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Attributed quote cards for VO lines 58-59 (Prathosh A.P., IISc; an IIT professor (anonymous); Parth Sarthi, Chariot co-founder). TEXT PENDING: script_long.md section 4 gives no exact on-screen text for these cards, so the cards must show no quote text until the scriptwriter/Main Brain supplies it. No photos of the people, no logos. Until then use name-free abstract quote-mark graphic.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C16",
+        "C20"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G34-quote-cards",
+      "status": "planned",
+      "used_in_scenes": [
+        "L42"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Recap: three tiles animate in: 'Token gap' (blocks icon), 'Tokenizer open' (code-bracket icon), 'Numbers = company claims' (G22 stamp mini). Icons only, no extra words beyond these tile titles taken from the VO meaning; if QC prefers zero extra text, show icons only.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C25",
+        "C28",
+        "C7",
+        "C5",
+        "C6",
+        "C8"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G35-recap-board",
+      "status": "planned",
+      "used_in_scenes": [
+        "L43"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "End card 10:18–10:30: navy background, 'Subscribe' text button (white on electric blue), two empty video-slot frames for YouTube end-screen elements (YouTube end screen needs 5–20 s; keep slots inside 16:9 safe area). No third-party logos. 9:16 variant for Shorts: 'Full video: channel पर' / 'Comment करें' variants as per Short scripts.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G36-end-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "L46",
+        "S1-07",
+        "S2-07"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Shorts-only sources strip for the last 2 s: Mist-grey 30px Noto Sans text on navy band above the bottom safe zone, exact text from script_shorts.md.",
+      "variants": [
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": null,
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G37-sources-card",
+      "status": "planned",
+      "used_in_scenes": [
+        "S1-07",
+        "S2-07",
+        "S3-07"
+      ]
+    },
+    {
+      "type": "text_card",
+      "provider": "original",
+      "build_spec": "Bold title card for Shorts: navy background, electric-blue underline sweep, white Noto Sans Devanagari Bold 88px title text (exact on-screen text).",
+      "variants": [
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": null,
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G38-title-card-short",
+      "status": "planned",
+      "used_in_scenes": [
+        "S2-01"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Line-art magnifying glass scanning across a blank document icon and finding nothing (empty result), electric-blue stroke.",
+      "variants": [
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C6"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G39-magnifier",
+      "status": "planned",
+      "used_in_scenes": [
+        "S3-04"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Simple downward arrow over two schematic token-block stacks (taller 'GPT-4' stack, shorter 'GPT-4o' stack), no numbers, no OpenAI logo; label 'Illustration — not a measurement'.",
+      "variants": [
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": "Illustration — not a measurement",
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C27"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G40-trend-down",
+      "status": "planned",
+      "used_in_scenes": [
+        "S1-06"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Generic taxi-meter style counter that ticks one step per token block passing by; rupee sign. No API provider branding.",
+      "variants": [
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": [
+        "C24"
+      ],
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G41-bill-meter",
+      "status": "planned",
+      "used_in_scenes": [
+        "S1-03"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Three icons appear in sequence for 'क्या है / क्या साबित है / क्या पता नहीं': cube (what), tick (proven), question mark (unknown). Icons only, no text.",
+      "variants": [
+        "16:9 1920x1080"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": null,
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G42-agenda-icons",
+      "status": "planned",
+      "used_in_scenes": [
+        "L04"
+      ]
+    },
+    {
+      "type": "original_graphic",
+      "provider": "original",
+      "build_spec": "Brand background loop: deep-navy gradient (#0A1A3F -> #12285C) with slow-drifting faint electric-blue grid lines (5% opacity), 20 s seamless loop. Used behind every text card and diagram.",
+      "variants": [
+        "16:9 1920x1080",
+        "9:16 1080x1920"
+      ],
+      "disclosure_label": null,
+      "fonts": [
+        "Noto Sans Devanagari",
+        "Noto Sans"
+      ],
+      "data_source_claims": null,
+      "licence_requirement": "Original work made in-house for this channel. Fonts: Noto family under SIL Open Font License 1.1 (record font name + version). No third-party logos, screenshots or images. Keep source files (.py/.svg/.ass) next to renders.",
+      "build_tool": "Python 3 + Pillow (raqm/HarfBuzz text shaping, verified available) for frames; ffmpeg (libass/harfbuzz) for encoding and overlays",
+      "local_path": null,
+      "id": "G43-bg-loop",
+      "status": "planned",
+      "used_in_scenes": [
+        "L01",
+        "L02",
+        "L04",
+        "L05",
+        "L08",
+        "L09",
+        "L10",
+        "L13",
+        "L14",
+        "L15",
+        "L17",
+        "L19",
+        "L21",
+        "L22",
+        "L23",
+        "L24",
+        "L25",
+        "L26",
+        "L28",
+        "L30",
+        "L34",
+        "L35",
+        "L36",
+        "L37",
+        "L38",
+        "L39",
+        "L42",
+        "L43",
+        "L44",
+        "S1-03",
+        "S1-06",
+        "S2-01",
+        "S3-01",
+        "S3-03",
+        "S3-04"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "server room blue light",
+      "alternate_queries": [
+        "data center corridor",
+        "server rack lights dark"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Abstract establishing image for 'AI model family launched'.",
+      "disclosure_label": "Representative stock footage — not Chariot's systems",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV01-server-room",
+      "status": "planned",
+      "used_in_scenes": [
+        "L03"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "new delhi city aerial",
+      "alternate_queries": [
+        "delhi skyline evening",
+        "new delhi traffic aerial"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Place context for the PIB announcement (city only; not the event venue).",
+      "disclosure_label": "Representative stock footage — not the launch event",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "Do not use footage that shows Bharat Mandapam or an event, so it is not mistaken for the launch"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV02-delhi-skyline",
+      "status": "planned",
+      "used_in_scenes": [
+        "L07"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "new delhi city aerial vertical",
+      "alternate_queries": [
+        "delhi skyline vertical",
+        "india city night vertical"
+      ],
+      "orientation": "portrait",
+      "min_resolution": "1080x1920 (or landscape >=3840x2160 for a 9:16 centre crop)",
+      "min_duration_s": 6,
+      "purpose": "Short 2 place context (city only; not the event).",
+      "disclosure_label": "Representative stock footage — not the launch event",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "Do not use footage that shows Bharat Mandapam or an event"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV02P-delhi-skyline-portrait",
+      "status": "planned",
+      "used_in_scenes": [
+        "S2-02"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "construction foundation concrete pour",
+      "alternate_queries": [
+        "building foundation construction",
+        "rebar foundation construction site"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Literal metaphor for 'foundation model'.",
+      "disclosure_label": null,
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "No identifiable workers' faces; no construction company branding/hoardings"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV03-foundation-construction",
+      "status": "planned",
+      "used_in_scenes": [
+        "L11"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "keyboard typing close up",
+      "alternate_queries": [
+        "typing keyboard macro",
+        "hands typing laptop close up dark"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Background texture for 'AI reads text in pieces'.",
+      "disclosure_label": null,
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "Keyboard must not show brand logo; no readable screen"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV04-keyboard",
+      "status": "planned",
+      "used_in_scenes": [
+        "L16"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "code on screen dark",
+      "alternate_queries": [
+        "programming code monitor",
+        "scrolling code screen"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Background for the 2023 'overcharged' API study line (generic, blurred 6px).",
+      "disclosure_label": "Stock footage (generic)",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "Code must be generic and unreadable after blur; no IDE/vendor branding"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV05-code-screen",
+      "status": "planned",
+      "used_in_scenes": [
+        "L20"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "studio microphone close up",
+      "alternate_queries": [
+        "condenser microphone studio",
+        "podcast microphone dark"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Introduce the voice/TTS section.",
+      "disclosure_label": "Representative stock footage — not Chariot's systems",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "No microphone brand logo visible; no person speaking"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV06-microphone",
+      "status": "planned",
+      "used_in_scenes": [
+        "L31"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "person wearing headphones back view",
+      "alternate_queries": [
+        "headphones listening silhouette",
+        "headphones on desk"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Generic listening context for 'speech models via platform sign-up'.",
+      "disclosure_label": "Representative stock footage — not Chariot's systems",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "No face; no visible app or device screen"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV07-headphones",
+      "status": "planned",
+      "used_in_scenes": [
+        "L33"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "server rack lights",
+      "alternate_queries": [
+        "computer chip macro",
+        "circuit board macro"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Compute/GPU context for IndiaAI Mission numbers.",
+      "disclosure_label": "Stock footage (generic)",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "No GPU/vendor brand names or logos (e.g. no visible maker logos on cards/chips)"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV08-server-rack",
+      "status": "planned",
+      "used_in_scenes": [
+        "L40"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "students studying laptop library",
+      "alternate_queries": [
+        "university library study",
+        "student laptop campus"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Background for 'researchers/students' segment of the subsidy split bar (blurred 8px, 30% opacity).",
+      "disclosure_label": "Stock footage (generic)",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "No identifiable faces after blur; must not suggest these are the researchers quoted or a specific institution"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV09-students-laptop",
+      "status": "planned",
+      "used_in_scenes": [
+        "L41"
+      ]
+    },
+    {
+      "type": "stock_video",
+      "provider": "pexels",
+      "fallback_provider": "pixabay",
+      "provider_priority": [
+        "pexels",
+        "pixabay"
+      ],
+      "search_query": "people using smartphone street india",
+      "alternate_queries": [
+        "indian market street people phone",
+        "family using smartphone india"
+      ],
+      "orientation": "landscape",
+      "min_resolution": "1920x1080",
+      "min_duration_s": 6,
+      "purpose": "Human ending: everyday Indians and phones, before CTA.",
+      "disclosure_label": "Stock footage (generic)",
+      "selection_rules": [
+        "No visible brand names or logos (laptops, phones, GPUs, keyboards, monitors)",
+        "No readable third-party UI or proprietary code",
+        "No close-up identifiable faces; if people appear, wide/back/blurred and in a neutral context",
+        "Must not look like a specific company's office, event or product",
+        "Reject any clip with watermark or AI-generated label unless provider marks it as licensed stock (prefer camera-shot clips)",
+        "Wide or mid shots; no close-up identifiable faces; phone screens not readable; nothing implying the people use Chariot or any AI app"
+      ],
+      "licence_requirement": "Pexels License (free use, attribution optional; no implied endorsement by people/brands shown; do not show identifiable people in a bad light; no unaltered resale). Record asset page URL, author, licence name and download date at download. Fallback: Pixabay Content License (free use, attribution optional; no misleading/deceptive use; no commercial use of recognisable trademarks/logos/brands; identifiable people not in immoral or illegal contexts). Record asset page URL, author, licence name and download date at download.",
+      "provider_page_url": null,
+      "author": null,
+      "licence_name": null,
+      "download_date": null,
+      "local_path": null,
+      "id": "SV10-street-smartphone",
+      "status": "planned",
+      "used_in_scenes": [
+        "L45"
+      ]
+    }
+  ]
+}

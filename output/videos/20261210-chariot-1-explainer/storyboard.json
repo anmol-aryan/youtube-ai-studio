@@ -1,0 +1,2198 @@
+{
+  "video_id": "20261210-chariot-1-explainer",
+  "stage": "PRE_PRODUCTION",
+  "owner": "visual-director",
+  "created": "2026-12-09",
+  "inputs": [
+    "script_long.md (v3)",
+    "script_shorts.md (v3)",
+    "config/channel.json",
+    "brief.md"
+  ],
+  "style_guide": "style_guide.md",
+  "asset_manifest": "asset_manifest.json",
+  "global_rules": [
+    "Narration and on-screen text are parsed verbatim from the v3 scripts; do not edit wording in the edit — send changes back to the scriptwriter.",
+    "Only free stock (Pexels, Pixabay) and original graphics. No AI-generated imagery (config visuals.ai_generation=false). No company footage, screenshots or logos (Chariot, PIB/GoI emblem, OpenAI, Google, Meta, Mistral, ElevenLabs, BharatGen, ThePrint, GitHub, Hugging Face).",
+    "Stock never stands in for Chariot's systems, the launch event or any named person. Every stock shot in a Chariot-context scene carries its disclosure_label.",
+    "Every Chariot-sourced number is on screen with the COMPANY CLAIM stamp (G22) and 'Source: Chariot (company claim)'.",
+    "Illustrative token splits are labelled 'Illustration — not a measurement' until the DEMO-TBD run exists.",
+    "PRODUCTION HOLD items (L34, S2-06) must be updated after the live re-check before recording.",
+    "Times are approximate; the editor re-times scenes to the final voice track and keeps scene order."
+  ],
+  "long_form": {
+    "aspect_ratio": "16:9",
+    "resolution": "1920x1080",
+    "fps": 30,
+    "target_duration": "about 10:30",
+    "scene_count": 46,
+    "scenes": [
+      {
+        "scene_id": "L01",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:00–0:10",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          0
+        ],
+        "narration": [
+          "जब आप किसी AI से हिंदी में बात करते हैं, तो बहुत से models के लिए वही बात, अंग्रेज़ी के मुकाबले, ज़्यादा \"tokens\" में टूटती है।"
+        ],
+        "claims": [
+          "C25",
+          "C26",
+          "C27",
+          "C28"
+        ],
+        "visual_purpose": "Hook: show the problem visually — a Hindi sentence becoming many token blocks.",
+        "shot_type": "Full-screen motion graphic, centred text",
+        "motion": "Type-on, then blocks break apart with 2-frame stagger; slow 3% push-in",
+        "on_screen_text": [
+          {
+            "at": "0:06",
+            "text": "एक बात, ज़्यादा tokens?"
+          }
+        ],
+        "source_line": null,
+        "disclosure_label": "Illustration — not a measurement",
+        "assets": [
+          "G01-token-split",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L02",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:10–0:17",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          1
+        ],
+        "narration": [
+          "और AI की दुनिया में tokens का मतलब है — पैसा, speed और memory।"
+        ],
+        "claims": [
+          "C24",
+          "C25"
+        ],
+        "visual_purpose": "Define the stakes: tokens = money, speed, memory.",
+        "shot_type": "Graphic, three-card layout",
+        "motion": "Cards slide in with 6-frame stagger",
+        "on_screen_text": [
+          {
+            "at": "0:12",
+            "text": "Tokens = पैसा · speed · memory"
+          }
+        ],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G02-tokens-triad",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L03",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:17–0:28",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          2
+        ],
+        "narration": [
+          "नवंबर 2026 में भारत में Chariot-1 नाम की एक AI model family launch हुई, और उसका एक हिस्सा इसी problem को कम करने का दावा करता है।"
+        ],
+        "claims": [
+          "C1",
+          "C6"
+        ],
+        "visual_purpose": "Introduce Chariot-1 as the news peg without implying stock is Chariot's hardware.",
+        "shot_type": "Stock B-roll, medium dolly along server aisle",
+        "motion": "Slow lateral dolly (source motion), 4% push-in, cool grade toward navy",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": "Representative stock footage — not Chariot's systems",
+        "assets": [
+          "SV01-server-room"
+        ]
+      },
+      {
+        "scene_id": "L04",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:28–0:35",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          3
+        ],
+        "narration": [
+          "आज समझते हैं — ये असल में क्या है, क्या साबित है, और क्या अभी तक पता ही नहीं है।"
+        ],
+        "claims": [],
+        "visual_purpose": "Promise of the video: what it is, what's proven, what's unknown.",
+        "shot_type": "Graphic, three icons",
+        "motion": "Icons pop in on each clause of the VO",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G42-agenda-icons",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L05",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:35–0:48",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          4
+        ],
+        "narration": [
+          "पहले basics। 26 November 2026 को PIB, यानी सरकार की Press Information Bureau, ने बताया कि MeitY के Secretary एस. कृष्णन ने नई दिल्ली के भारत मंडपम में Chariot-1 foundation models launch किए।"
+        ],
+        "claims": [
+          "C1"
+        ],
+        "visual_purpose": "State the official announcement with its source.",
+        "shot_type": "Recreated text card, centred",
+        "motion": "Card fades up; 1% drift",
+        "on_screen_text": [
+          {
+            "at": "0:40",
+            "text": "PIB release, 26 Nov 2026: Chariot-1 launch की घोषणा · Bharat Mandapam"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": null,
+        "assets": [
+          "G03-pib-textcard",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L06",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:48–0:58",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          5
+        ],
+        "narration": [
+          "इन्हें Noida की company Chariot Artificial Intelligence ने बनाया है, जिसके co-founders हैं पार्थ सारथी और सुव्रत भूषण।"
+        ],
+        "claims": [
+          "C2",
+          "C14"
+        ],
+        "visual_purpose": "Who built it and where.",
+        "shot_type": "Schematic map graphic",
+        "motion": "Pins drop, gentle 3% zoom to Noida pin",
+        "on_screen_text": [
+          {
+            "at": "0:52",
+            "text": "Chariot Artificial Intelligence Pvt. Ltd. · Noida"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": "Schematic map",
+        "assets": [
+          "G04-map-pin"
+        ]
+      },
+      {
+        "scene_id": "L07",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "0:58–1:12",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          6,
+          7
+        ],
+        "narration": [
+          "PIB के मुताबिक ये company IndiaAI Mission की \"पहली चार teams\" में से एक है, और ये models \"भारत में scratch से pre-train\" किए गए हैं।",
+          "ये सरकार और company का statement है; इसे जाँचने वाली कोई technical report हमें नहीं मिली।"
+        ],
+        "claims": [
+          "C2",
+          "C13"
+        ],
+        "visual_purpose": "Flag that 'pre-trained from scratch' is a statement, not independently verified.",
+        "shot_type": "Stock city B-roll with lower-third quote card",
+        "motion": "Slow aerial drift; card slides from left",
+        "on_screen_text": [
+          {
+            "at": "1:05",
+            "text": "'Pre-trained from scratch' — सरकार/company का statement"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": "Representative stock footage — not the launch event",
+        "assets": [
+          "SV02-delhi-skyline",
+          "G12-question-card"
+        ]
+      },
+      {
+        "scene_id": "L08",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "1:12–1:25",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          8,
+          9
+        ],
+        "narration": [
+          "पहली चीज़ है एक LLM — large language model, यानी text पढ़ने-लिखने वाला AI।",
+          "PIB के मुताबिक ये करीब 11 billion parameters का model है, जिसमें हर token पर सिर्फ़ लगभग 4 billion active होते हैं।"
+        ],
+        "claims": [
+          "C3"
+        ],
+        "visual_purpose": "Explain the LLM and the 11B total / 4B active idea.",
+        "shot_type": "Diagram, centre frame",
+        "motion": "Token dot enters, 4 of 11 squares light",
+        "on_screen_text": [
+          {
+            "at": "1:20",
+            "text": "LLM: ~11B parameters (MoE) · ~4B active per token"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": "Illustrative diagram",
+        "assets": [
+          "G05-moe-active",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L09",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "1:25–1:33",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          10
+        ],
+        "narration": [
+          "और ये तीन sizes में है — 10.7 billion, 1.7 billion और 745 million — data centre से लेकर phone तक के लिए।"
+        ],
+        "claims": [
+          "C3"
+        ],
+        "visual_purpose": "Three sizes from data centre to phone.",
+        "shot_type": "Diagram, ladder",
+        "motion": "Steps build bottom-up",
+        "on_screen_text": [
+          {
+            "at": "1:28",
+            "text": "Sizes: 10.7B · 1.7B · 745M"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": null,
+        "assets": [
+          "G06-size-ladder",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L10",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "1:33–2:00",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          11,
+          12,
+          13
+        ],
+        "narration": [
+          "दूसरी चीज़ है text-to-speech, यानी लिखे text को आवाज़ में बदलने वाला model।",
+          "PIB के मुताबिक ये English के साथ 10 Indian languages में बोलता है, जबकि company की अपनी website Urdu जोड़कर 11 बताती है।",
+          "PIB ये भी कहता है कि ये numbers, dates, currency और URLs को context के हिसाब से पढ़ता है।"
+        ],
+        "claims": [
+          "C4"
+        ],
+        "visual_purpose": "Explain the TTS model and show the 10 vs 11 language count as attributed, not settled.",
+        "shot_type": "Graphic grid of chips",
+        "motion": "Chips pop row by row; header toggles at 1:45",
+        "on_screen_text": [
+          {
+            "at": "1:40",
+            "text": "TTS (PIB): English + हिंदी, বাংলা, मराठी, தமிழ், తెలుగు, ಕನ್ನಡ, മലയാളം, ગુજરાતી, ਪੰਜਾਬੀ, ଓଡ଼ିଆ"
+          },
+          {
+            "at": "1:45",
+            "text": "Company website: 11 Indian languages (Urdu सहित)"
+          }
+        ],
+        "source_line": "Source: PIB · Chariot website",
+        "disclosure_label": null,
+        "assets": [
+          "G07-language-chips",
+          "G43-bg-loop"
+        ],
+        "notes": "Source line switches from 'Source: PIB' (1:40) to 'Source: Chariot (company claim)' (1:45). VO line 13 (numbers/dates/currency/URLs) plays over the chips; no extra text."
+      },
+      {
+        "scene_id": "L11",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "2:00–2:25",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          14,
+          15
+        ],
+        "narration": [
+          "अब, \"foundation model\" होता क्या है? Stanford के researchers के 2021 के एक paper के मुताबिक — ऐसा model जो बहुत बड़े, broad data पर train हो, और फिर कई अलग-अलग कामों के लिए adapt किया जा सके।",
+          "उन्होंने \"foundation\" शब्द सोच-समझकर चुना — नींव ज़रूरी है, पर अधूरी भी; इमारत उस पर बाकी लोग बनाते हैं।"
+        ],
+        "claims": [
+          "C22"
+        ],
+        "visual_purpose": "Define 'foundation model' using the paper and the foundation metaphor.",
+        "shot_type": "Stock B-roll then diagram overlay",
+        "motion": "Stock 4 s with push-in, dissolve (10 frames) into G08 build",
+        "on_screen_text": [
+          {
+            "at": "2:10",
+            "text": "Foundation model: broad data पर train, कई कामों के लिए adapt — Bommasani et al., Stanford, 2021"
+          }
+        ],
+        "source_line": "Source: Bommasani et al., Stanford, 2021",
+        "disclosure_label": null,
+        "assets": [
+          "SV03-foundation-construction",
+          "G08-foundation-building"
+        ]
+      },
+      {
+        "scene_id": "L12",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "2:25–2:38",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          16
+        ],
+        "narration": [
+          "Chariot में भी यही pattern दिखता है: company कहती है कि उसका speech recognition model Chariot-1 से ही post-train किया गया है, और वो खुद को \"speech research lab\" बताती है।"
+        ],
+        "claims": [
+          "C11"
+        ],
+        "visual_purpose": "Show Chariot's own claim that its ASR model is built on Chariot-1.",
+        "shot_type": "Diagram continuation",
+        "motion": "New building grows from slab; stamp lands",
+        "on_screen_text": [],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": null,
+        "assets": [
+          "G09-post-train-branch",
+          "G22-claim-stamp"
+        ]
+      },
+      {
+        "scene_id": "L13",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "2:38–2:52",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          17,
+          18
+        ],
+        "narration": [
+          "अब \"11 में से 4 billion active\" का मतलब। Mixture-of-Experts design में हर layer में कई \"experts\", यानी छोटे sub-networks होते हैं, और एक router हर token को उनमें से सिर्फ़ कुछ के पास भेजता है।",
+          "जैसे बड़े hospital में हर मरीज़ हर doctor के पास नहीं जाता — reception उसे सही department भेज देता है।"
+        ],
+        "claims": [
+          "C23"
+        ],
+        "visual_purpose": "Explain Mixture-of-Experts with the hospital analogy.",
+        "shot_type": "Flat animation, wide",
+        "motion": "Dots travel from reception to 2 doors each",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": "Analogy",
+        "assets": [
+          "G10-hospital-router",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L14",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "2:52–3:05",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          19
+        ],
+        "narration": [
+          "मसलन, Mistral AI के Mixtral में कुल करीब 47 billion parameters हैं, पर हर token पर सिर्फ़ 13 billion इस्तेमाल होते हैं।"
+        ],
+        "claims": [
+          "C23"
+        ],
+        "visual_purpose": "Concrete MoE example (Mixtral).",
+        "shot_type": "Bar graphic",
+        "motion": "Bar fills to 13B of 47B",
+        "on_screen_text": [
+          {
+            "at": "2:55",
+            "text": "Mixtral: ~47B total · 13B active per token"
+          }
+        ],
+        "source_line": "Source: Mixtral paper (Jiang et al., 2024)",
+        "disclosure_label": null,
+        "assets": [
+          "G11-mixtral-bar",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L15",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "3:05–3:15",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          20
+        ],
+        "narration": [
+          "हाँ, \"11 billion\" और \"10.7 billion\" का आपस में रिश्ता किसी source में साफ़ नहीं लिखा।"
+        ],
+        "claims": [
+          "C3"
+        ],
+        "visual_purpose": "Honest caveat: 11B vs 10.7B relationship unclear.",
+        "shot_type": "Caveat text card",
+        "motion": "Card fades in with amber rule",
+        "on_screen_text": [
+          {
+            "at": "3:10",
+            "text": "11B बनाम 10.7B: रिश्ता sources में साफ़ नहीं"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": null,
+        "assets": [
+          "G12-question-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L16",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "3:15–3:27",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          21
+        ],
+        "narration": [
+          "अब आज का सबसे ज़रूरी idea — tokens। AI text को टुकड़ों में तोड़कर पढ़ता है; एक token पूरा शब्द हो सकता है, शब्द का हिस्सा, या एक अकेला character।"
+        ],
+        "claims": [
+          "C24"
+        ],
+        "visual_purpose": "Define tokens: whole word / part / character.",
+        "shot_type": "Stock texture then graphic",
+        "motion": "Stock 3 s, cut to word-split animation",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": "Illustration — not a measurement",
+        "assets": [
+          "SV04-keyboard",
+          "G13-word-split"
+        ]
+      },
+      {
+        "scene_id": "L17",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "3:27–3:45",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          22,
+          23
+        ],
+        "narration": [
+          "OpenAI का English के लिए rule of thumb है — एक token लगभग 4 characters के बराबर।",
+          "API का bill tokens पर बनता है, और OpenAI खुद मानता है कि कुछ भाषाओं में ज़्यादा tokens लगने से इस्तेमाल महँगा पड़ सकता है।"
+        ],
+        "claims": [
+          "C24"
+        ],
+        "visual_purpose": "English rule of thumb and token-based billing.",
+        "shot_type": "Graphic",
+        "motion": "Characters bracket into a token; meter ticks",
+        "on_screen_text": [
+          {
+            "at": "3:30",
+            "text": "English: 1 token ≈ 4 characters (OpenAI rule of thumb)"
+          }
+        ],
+        "source_line": "Source: OpenAI Help Center",
+        "disclosure_label": null,
+        "assets": [
+          "G14-chars-per-token",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L18",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "3:45–3:52",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          24
+        ],
+        "narration": [
+          "ज़्यादा tokens का मतलब धीमा जवाब, और model की memory — context window — में कम text।"
+        ],
+        "claims": [
+          "C25"
+        ],
+        "visual_purpose": "More tokens = slower and less context.",
+        "shot_type": "Graphic",
+        "motion": "Context window fills; hourglass flips",
+        "on_screen_text": [],
+        "source_line": "Source: Petrov et al., NeurIPS 2023",
+        "disclosure_label": "Illustration — not a measurement",
+        "assets": [
+          "G15-context-window"
+        ]
+      },
+      {
+        "scene_id": "L19",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "3:52–4:07",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          25,
+          26
+        ],
+        "narration": [
+          "Oxford के researchers ने NeurIPS 2023 के एक paper में दिखाया कि एक ही text अलग-अलग भाषाओं में 15 गुना तक ज़्यादा tokens ले सकता है।",
+          "ये सबसे बुरा case है, हिंदी का figure नहीं — पर ये फ़र्क multilingual tokenizers में भी दिखा।"
+        ],
+        "claims": [
+          "C25"
+        ],
+        "visual_purpose": "Research finding: up to 15x, worst case, not a Hindi figure.",
+        "shot_type": "Bar graphic",
+        "motion": "Second bar grows to 15x; amber 'worst case' tag snaps on",
+        "on_screen_text": [
+          {
+            "at": "3:55",
+            "text": "Up to 15x tokens — worst case, Hindi figure नहीं · Petrov et al., NeurIPS 2023"
+          }
+        ],
+        "source_line": "Source: Petrov et al., NeurIPS 2023",
+        "disclosure_label": null,
+        "assets": [
+          "G16-15x-bar",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L20",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "4:07–4:13",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          27
+        ],
+        "narration": [
+          "एक और 2023 study ने कहा कि OpenAI के API पर कई भाषाओं के users असल में \"overcharged\" हो रहे हैं, और अक्सर results भी कमज़ोर पाते हैं।"
+        ],
+        "claims": [
+          "C26"
+        ],
+        "visual_purpose": "2023 'overcharged' study.",
+        "shot_type": "Stock B-roll (blurred) with source line",
+        "motion": "Slow drift",
+        "on_screen_text": [],
+        "source_line": "Source: Ahia et al., 2023",
+        "disclosure_label": "Stock footage (generic)",
+        "assets": [
+          "SV05-code-screen"
+        ]
+      },
+      {
+        "scene_id": "L21",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "4:13–4:22",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          28
+        ],
+        "narration": [
+          "Krutrim AI के researchers के मुताबिक, Meta के LLaMA-4 tokenizer पर Odia में एक शब्द औसतन 10.5 tokens तक में टूटता है।"
+        ],
+        "claims": [
+          "C28"
+        ],
+        "visual_purpose": "Krutrim research figure on Odia.",
+        "shot_type": "Text card",
+        "motion": "Odia word fades in, then text",
+        "on_screen_text": [
+          {
+            "at": "4:15",
+            "text": "Odia: up to 10.5 tokens/word (LLaMA-4 tokenizer) · Krutrim AI research"
+          }
+        ],
+        "source_line": "Source: Krutrim AI research",
+        "disclosure_label": null,
+        "assets": [
+          "G17-odia-fertility",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L22",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "4:22–4:38",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          29,
+          30
+        ],
+        "narration": [
+          "चलिए खुद देखते हैं — एक ही वाक्य, English और हिंदी में; हर रंग एक token।",
+          "गिनती screen पर है — हमने खुद चलाकर record की है; tool, version और तारीख नीचे लिखी है।"
+        ],
+        "claims": [
+          "DEMO-TBD"
+        ],
+        "visual_purpose": "CONDITIONAL demo. Variant A only if the token demo has been run and logged; otherwise variant B illustration and the two DEMO VO lines are cut.",
+        "shot_type": "Split screen",
+        "motion": "Left/right sentences type on, then split into blocks",
+        "on_screen_text": [
+          {
+            "at": "4:25",
+            "text": "हमारा test · [date] · [tool + version]",
+            "condition": "variant A: only after DEMO-TBD run; fill [date] and [tool + version] from run log"
+          },
+          {
+            "at": "4:25",
+            "text": "Illustration — not a measurement",
+            "condition": "variant B: fallback, default"
+          }
+        ],
+        "source_line": null,
+        "disclosure_label": "Illustration — not a measurement (variant B)",
+        "assets": [
+          "G18-demo-splitscreen",
+          "G43-bg-loop"
+        ],
+        "flags": [
+          "DEMO-TBD: no token numbers may be shown until the demo is run and recorded (script_long.md DEMO-TBD spec)",
+          "If variant B: VO indices 29-30 are cut and following scenes shift ~16 s earlier"
+        ]
+      },
+      {
+        "scene_id": "L23",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "4:38–5:00",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          31,
+          32
+        ],
+        "narration": [
+          "लेकिन कहानी रुकी नहीं है। 2024 की एक study ने 12 LLMs के tokenizers को सभी 22 official Indian languages पर जाँचा — SUTRA का tokenizer सबसे अच्छा रहा, और GPT-4o का, GPT-4 से बेहतर निकला।",
+          "यानी \"हिंदी महँगी\" वाली बात model पर depend करती है; कुछ नए tokenizers में ये gap कम हुआ है, पर ख़त्म नहीं हुआ।"
+        ],
+        "claims": [
+          "C27",
+          "C28"
+        ],
+        "visual_purpose": "Newer tokenizers narrowed the gap in some models; not closed.",
+        "shot_type": "Text card with 22-square grid",
+        "motion": "Grid squares light sequentially",
+        "on_screen_text": [
+          {
+            "at": "4:50",
+            "text": "Gap model पर depend करता है · कुछ नए tokenizers में कम हुआ, ख़त्म नहीं · Tamang & Bora, 2024"
+          }
+        ],
+        "source_line": "Source: Tamang & Bora, 2024",
+        "disclosure_label": null,
+        "assets": [
+          "G19-study-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L24",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "5:00–5:12",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          33
+        ],
+        "narration": [
+          "यहीं आता है Chariot का IndicShift tokenizer। हिंदी का \"भ\", गुजराती का \"ભ\", ओड़िया का \"ଭ\", तेलुगु का \"భ\" — दिखते अलग हैं, पर चारों एक ही आवाज़ \"भ\" के अक्षर हैं।"
+        ],
+        "claims": [
+          "C6"
+        ],
+        "visual_purpose": "Introduce IndicShift via four letters for one sound.",
+        "shot_type": "Typographic full frame",
+        "motion": "Letters fade in left to right, 8-frame stagger",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G20-bha-letters",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L25",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "5:12–5:35",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          34,
+          35
+        ],
+        "narration": [
+          "Company के blog के मुताबिक IndicShift, tokens बनाने से पहले, ऐसे अक्षरों को एक साझा set of \"atoms\" पर map करता है — और ये reversible है, यानी वापस original script में बदला जा सकता है।",
+          "PIB के मुताबिक ये 350 साझा letters से 12 scripts के 1,012 characters represent करता है; company के blog के मुताबिक इनमें से दस Brahmic scripts पर ये mapping लागू होती है, और Urdu, Kashmiri और Santali की scripts बिना बदलाव के जाती हैं।"
+        ],
+        "claims": [
+          "C6"
+        ],
+        "visual_purpose": "Show the shared-atom mapping is reversible, and the script counts.",
+        "shot_type": "Diagram animation",
+        "motion": "Merge into atom, hold, split back; counters",
+        "on_screen_text": [
+          {
+            "at": "5:25",
+            "text": "PIB: 350 letters → 12 scripts के 1,012 characters"
+          },
+          {
+            "at": "5:30",
+            "text": "12 scripts · mapping: 10 Brahmic scripts (company blog)"
+          }
+        ],
+        "source_line": "Source: PIB · Chariot blog (company claim)",
+        "disclosure_label": "Illustrative diagram",
+        "assets": [
+          "G21-atom-morph",
+          "G43-bg-loop"
+        ],
+        "notes": "5:25 card uses 'Source: PIB'; 5:30 card uses 'Source: Chariot (company claim)'."
+      },
+      {
+        "scene_id": "L26",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "5:35–5:46",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          36,
+          37
+        ],
+        "narration": [
+          "अब numbers — और ध्यान रहे, ये सब company के अपने दावे हैं।",
+          "PIB release में company का दावा है कि IndicShift, Indian text पर, OpenAI के GPT tokenizer से \"ढाई गुना तक कम\" tokens लेता है।"
+        ],
+        "claims": [
+          "C6"
+        ],
+        "visual_purpose": "Company claim: up to 2.5x fewer tokens.",
+        "shot_type": "Claim card",
+        "motion": "Stamp slams in with the number",
+        "on_screen_text": [
+          {
+            "at": "5:40",
+            "text": "COMPANY CLAIM: up to 2.5x fewer tokens vs OpenAI GPT tokenizer"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": null,
+        "assets": [
+          "G22-claim-stamp",
+          "G12-question-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L27",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "5:46–6:00",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          38,
+          39
+        ],
+        "narration": [
+          "Blog में दावा है — करीब 1.73 tokens प्रति शब्द, जबकि Gemma 4 पर 3.38 और Llama 3.1 पर 8.55।",
+          "ये tests company ने खुद चलाए; कोई independent जाँच हमें नहीं मिली।"
+        ],
+        "claims": [
+          "C6"
+        ],
+        "visual_purpose": "Company claim tokens/word vs other tokenizers; tests self-run.",
+        "shot_type": "Bar graphic",
+        "motion": "Bars grow; stamp stays on",
+        "on_screen_text": [
+          {
+            "at": "5:50",
+            "text": "COMPANY CLAIM: 1.73 tokens/word · Gemma 4: 3.38 · Llama 3.1: 8.55"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": null,
+        "assets": [
+          "G23-fertility-bars",
+          "G22-claim-stamp"
+        ]
+      },
+      {
+        "scene_id": "L28",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "6:00–6:10",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          40
+        ],
+        "narration": [
+          "जो पक्का है — IndicShift Apache 2.0 licence के साथ GitHub और Hugging Face पर open source है; और ये tokenizer है, पूरा model नहीं।"
+        ],
+        "claims": [
+          "C7"
+        ],
+        "visual_purpose": "What is confirmed: tokenizer is open source under Apache 2.0.",
+        "shot_type": "Recreated text card",
+        "motion": "Card fades up with electric-blue tick",
+        "on_screen_text": [
+          {
+            "at": "6:05",
+            "text": "Open source: Apache 2.0 · GitHub + Hugging Face · tokenizer only"
+          }
+        ],
+        "source_line": "Source: GitHub Chariot-AI/indic-shift",
+        "disclosure_label": null,
+        "assets": [
+          "G24-opensource-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L29",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "6:10–6:25",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          41
+        ],
+        "narration": [
+          "पर कम tokens का मतलब अपने-आप समझदार model नहीं। Company के मुताबिक, उसके अपने 1 billion parameter वाले test models में, अलग-अलग test sets पर, एक technical पैमाने — bits-per-byte — पर सुधार करीब 1 से 5 percent के बीच रहा।"
+        ],
+        "claims": [
+          "C6"
+        ],
+        "visual_purpose": "Fewer tokens is not smarter; small company-claimed gain.",
+        "shot_type": "Caveat card then small bar",
+        "motion": "Card, then range bar draws",
+        "on_screen_text": [
+          {
+            "at": "6:15",
+            "text": "कम tokens ≠ अपने-आप समझदार model"
+          },
+          {
+            "at": "6:20",
+            "text": "COMPANY CLAIM: ~1–5% सुधार vs Gemma 4 / Sarvam-105B tokenizers (bits-per-byte, 1B test models)"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": null,
+        "assets": [
+          "G12-question-card",
+          "G25-bpb-small-bar",
+          "G22-claim-stamp"
+        ],
+        "notes": "Optional jargon gloss line is NOT on-screen text; if voiced, no extra card."
+      },
+      {
+        "scene_id": "L30",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "6:25–6:35",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          42
+        ],
+        "narration": [
+          "Training पर भी दो दावे हैं — \"Nested Training\" से 62 percent और \"Mixture of Vocabularies\" से 38 percent तेज़ training; दोनों पर कोई paper हमें नहीं मिला।"
+        ],
+        "claims": [
+          "C8"
+        ],
+        "visual_purpose": "Training-speed claims without papers.",
+        "shot_type": "Claim card",
+        "motion": "Stamp lands",
+        "on_screen_text": [
+          {
+            "at": "6:28",
+            "text": "COMPANY CLAIM: Nested Training 62% · MoV 38% तेज़ · paper नहीं मिला"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": null,
+        "assets": [
+          "G22-claim-stamp",
+          "G12-question-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L31",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "6:35–6:48",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          43
+        ],
+        "narration": [
+          "Chariot का असली focus आवाज़ लगता है। Company का दावा है कि उसके TTS का हिंदी में character error rate, यानी CER, 7.60 percent है।"
+        ],
+        "claims": [
+          "C5",
+          "C11"
+        ],
+        "visual_purpose": "Shift to voice; company CER claim.",
+        "shot_type": "Stock B-roll then claim card",
+        "motion": "Stock 4 s slow push, cut to card",
+        "on_screen_text": [
+          {
+            "at": "6:45",
+            "text": "COMPANY CLAIM: Hindi CER 7.60% (ElevenLabs v3: 8.00%)"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": "Representative stock footage — not Chariot's systems",
+        "assets": [
+          "SV06-microphone",
+          "G22-claim-stamp",
+          "G12-question-card"
+        ]
+      },
+      {
+        "scene_id": "L32",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "6:48–7:05",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          44,
+          45
+        ],
+        "narration": [
+          "CER मतलब — AI की आवाज़ को दूसरा AI सुनकर text में लिखता है, और गिना जाता है कितने अक्षर गलत निकले; कम मतलब बेहतर।",
+          "Company के page पर ElevenLabs v3 का 8.00 percent है — फ़र्क छोटा है, और test company ने खुद, automatic speech recognisers से चलाया।"
+        ],
+        "claims": [
+          "C5"
+        ],
+        "visual_purpose": "Explain CER and show the small, self-run difference.",
+        "shot_type": "Diagram pipeline then bars",
+        "motion": "Waveform -> ASR -> text diff; bars 7.60 vs 8.00",
+        "on_screen_text": [
+          {
+            "at": "6:58",
+            "text": "Company-run test · automatic ASR से measured"
+          }
+        ],
+        "source_line": "Source: Chariot (company claim)",
+        "disclosure_label": "Illustrative diagram",
+        "assets": [
+          "G26-cer-pipeline",
+          "G22-claim-stamp"
+        ]
+      },
+      {
+        "scene_id": "L33",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "7:05–7:15",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          46
+        ],
+        "narration": [
+          "Speech models company के platform पर sign-up से मिलते बताए गए हैं; prices, licence और terms हमें नहीं दिखे।"
+        ],
+        "claims": [
+          "C10"
+        ],
+        "visual_purpose": "Access via sign-up; terms not visible.",
+        "shot_type": "Stock B-roll",
+        "motion": "Slow push-in",
+        "on_screen_text": [],
+        "source_line": "Source: Chariot website",
+        "disclosure_label": "Representative stock footage — not Chariot's systems",
+        "assets": [
+          "SV07-headphones"
+        ]
+      },
+      {
+        "scene_id": "L34",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "7:15–7:37",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          47,
+          48,
+          49
+        ],
+        "narration": [
+          "तो scorecard। पता है — launch हुआ, sizes बताए गए, और tokenizer open है।",
+          "पता नहीं — Chariot-1 LLM के weights, public API, app या licence। हमारी research के समय तक (दिसंबर 2026 की शुरुआत) हमें इनकी जानकारी नहीं मिली; Hugging Face पर company के सिर्फ़ दो tokenizer दिखे।",
+          "इसका मतलब ये नहीं कि model closed है — बस public जानकारी हमें नहीं मिली।"
+        ],
+        "claims": [
+          "C1",
+          "C3",
+          "C7",
+          "C9"
+        ],
+        "visual_purpose": "Scorecard: known vs unknown.",
+        "shot_type": "Two-column board",
+        "motion": "Rows tick in left column, then question marks right",
+        "on_screen_text": [
+          {
+            "at": "7:25",
+            "text": "LLM weights / API / licence: नहीं मिले (हमारी research, दिसंबर 2026 की शुरुआत)",
+            "note": "PRODUCTION HOLD: replace research-period wording with the live re-check date before recording"
+          }
+        ],
+        "source_line": "Source: PIB · Hugging Face (chariot-ai)",
+        "disclosure_label": null,
+        "assets": [
+          "G27-scorecard",
+          "G43-bg-loop"
+        ],
+        "flags": [
+          "PRODUCTION HOLD: live dated re-check of huggingface.co/chariot-ai and chariot.in/news required before recording; update 7:25 text if anything changed"
+        ]
+      },
+      {
+        "scene_id": "L35",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "7:37–7:47",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          50
+        ],
+        "narration": [
+          "तुलना के लिए, 26 November को BharatGen ने Patram 1.5 नाम का 7 billion parameter का model निकाला, जिसके weights Hugging Face पर हैं।"
+        ],
+        "claims": [
+          "C21"
+        ],
+        "visual_purpose": "Comparison: an open-weights model from another mission effort.",
+        "shot_type": "Text card",
+        "motion": "Card slides in",
+        "on_screen_text": [
+          {
+            "at": "7:40",
+            "text": "BharatGen Patram 1.5 (7B): open weights · 26 Nov 2026"
+          }
+        ],
+        "source_line": "Source: Business Today",
+        "disclosure_label": null,
+        "assets": [
+          "G28-patram-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L36",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "7:47–8:00",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          51,
+          52
+        ],
+        "narration": [
+          "Training data, GPUs, कुल compute — ये भी नहीं बताए गए।",
+          "तारीख पर भी फ़र्क है: company के event page पर 25 November लिखा है, PIB release 26 की है।"
+        ],
+        "claims": [
+          "C1",
+          "C13"
+        ],
+        "visual_purpose": "More unknowns and the date discrepancy.",
+        "shot_type": "Date chips",
+        "motion": "Chips flip in",
+        "on_screen_text": [
+          {
+            "at": "7:55",
+            "text": "Event page: 25 Nov · PIB release: 26 Nov"
+          }
+        ],
+        "source_line": "Source: PIB · Chariot event page",
+        "disclosure_label": null,
+        "assets": [
+          "G29-date-chips",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L37",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "8:00–8:08",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          53
+        ],
+        "narration": [
+          "और PIB इसे \"पहली चार teams\" में गिनता है, जबकि March 2026 की 12 model builders वाली सरकारी list में Chariot का नाम नहीं; ये कैसे जुड़ता है, हमें मिले public records में साफ़ नहीं।"
+        ],
+        "claims": [
+          "C2",
+          "C18"
+        ],
+        "visual_purpose": "Unclear link between 'first four teams' and the March 2026 list of 12.",
+        "shot_type": "Graphic",
+        "motion": "List icon with question mark",
+        "on_screen_text": [],
+        "source_line": "Source: PIB",
+        "disclosure_label": null,
+        "assets": [
+          "G29-date-chips",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L38",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "8:08–8:20",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          54
+        ],
+        "narration": [
+          "आगे company करीब 70 billion parameter model और लंबे समय में trillion parameters का plan बताती है — ये plan है, fact नहीं।"
+        ],
+        "claims": [
+          "C15"
+        ],
+        "visual_purpose": "Future plans are plans, not facts.",
+        "shot_type": "Ghosted staircase with amber stamp",
+        "motion": "Dashed steps draw on; stamp lands",
+        "on_screen_text": [
+          {
+            "at": "8:12",
+            "text": "Plan, fact नहीं: ~70B model · long-term trillion"
+          }
+        ],
+        "source_line": "Source: Chariot (company plan)",
+        "disclosure_label": null,
+        "assets": [
+          "G30-plan-stamp",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L39",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "8:20–8:35",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          55
+        ],
+        "narration": [
+          "ये सब IndiaAI Mission का हिस्सा है, जिसे Cabinet ने 7 March 2024 को 10,371.92 crore रुपये के outlay के साथ मंज़ूर किया; target है 10,000 से ज़्यादा GPUs।"
+        ],
+        "claims": [
+          "C17"
+        ],
+        "visual_purpose": "IndiaAI Mission budget and target.",
+        "shot_type": "Counter graphic",
+        "motion": "Rupee counter rolls up",
+        "on_screen_text": [
+          {
+            "at": "8:25",
+            "text": "IndiaAI Mission: ₹10,371.92 crore · Cabinet, 7 Mar 2024"
+          }
+        ],
+        "source_line": "Source: PIB",
+        "disclosure_label": null,
+        "assets": [
+          "G31-rupee-counter",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L40",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "8:35–8:50",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          56
+        ],
+        "narration": [
+          "25 March 2026 को सरकार ने Lok Sabha में बताया कि 12 organisations और consortia को foundation models के लिए support मिल रहा है, और 38,231 GPUs onboard हैं, औसतन 65 रुपये प्रति GPU-hour की subsidised दर पर।"
+        ],
+        "claims": [
+          "C18"
+        ],
+        "visual_purpose": "Mission scale in 2026: models supported, GPUs.",
+        "shot_type": "Stock + grid overlay",
+        "motion": "Grid fills over blurred server stock",
+        "on_screen_text": [
+          {
+            "at": "8:40",
+            "text": "38,231 GPUs · 14 providers · avg ₹65/GPU-hour (25 Mar 2026)"
+          }
+        ],
+        "source_line": "Source: PIB (Lok Sabha reply)",
+        "disclosure_label": "Schematic",
+        "assets": [
+          "SV08-server-rack",
+          "G32-gpu-grid"
+        ]
+      },
+      {
+        "scene_id": "L41",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "8:50–9:05",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          57
+        ],
+        "narration": [
+          "पर सवाल भी हैं। ThePrint के analysis के मुताबिक compute subsidy के 1,275 crore में से 1,058 crore नौ model builders को गए, और researchers और students को सिर्फ़ करीब 0.8 percent।"
+        ],
+        "claims": [
+          "C19"
+        ],
+        "visual_purpose": "Critique: subsidy concentration (aggregate only).",
+        "shot_type": "Stacked bar over blurred stock",
+        "motion": "Bar segments fill; amber call-out zooms on 0.8%",
+        "on_screen_text": [
+          {
+            "at": "8:55",
+            "text": "ThePrint analysis: ₹1,058 cr of ₹1,275 cr → 9 model builders · ₹10.14 cr (0.8%) → researchers/students/fellows"
+          }
+        ],
+        "source_line": "Source: ThePrint analysis",
+        "disclosure_label": "Stock footage (generic)",
+        "assets": [
+          "G33-subsidy-splitbar",
+          "SV09-students-laptop"
+        ]
+      },
+      {
+        "scene_id": "L42",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "9:05–9:25",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          58,
+          59
+        ],
+        "narration": [
+          "IISc के प्रतोष ए.पी. कहते हैं कि GPU access नाकाफ़ी और बिखरा हुआ है; एक IIT professor का कहना है कि \"language\" पर इतना ज़ोर ठीक नहीं — language ही अकेला frontier नहीं है।",
+          "वहीं Chariot के co-founder पार्थ सारथी का कहना है कि भारत जैसे बड़े, विविध देश को कहीं और बने AI पर निर्भर नहीं रहना चाहिए।"
+        ],
+        "claims": [
+          "C16",
+          "C20"
+        ],
+        "visual_purpose": "Expert critiques and the co-founder's view, attributed.",
+        "shot_type": "Quote cards",
+        "motion": "Cards cross-fade",
+        "on_screen_text": [],
+        "source_line": "Source: ThePrint · Chariot",
+        "disclosure_label": null,
+        "assets": [
+          "G34-quote-cards",
+          "G43-bg-loop"
+        ],
+        "flags": [
+          "TEXT PENDING: script gives no exact quote-card text; show no quote text until supplied by scriptwriter/Main Brain"
+        ]
+      },
+      {
+        "scene_id": "L43",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "9:25–9:45",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          60,
+          61,
+          62
+        ],
+        "narration": [
+          "तो मेरी राय? Chariot-1 को किसी global AI से मुकाबले की तरह देखना सही नहीं — PIB के मुताबिक ये छोटे sizes में है, phone से data centre तक के लिए।",
+          "Token gap एक असली problem है, और Chariot ही नहीं, Krutrim जैसी teams भी इस पर काम कर रही हैं। Tokenizer open है — ये अच्छी बात है।",
+          "पर हर बड़ा number अभी company का अपना है।"
+        ],
+        "claims": [
+          "C3",
+          "C5",
+          "C6",
+          "C7",
+          "C8",
+          "C25",
+          "C28"
+        ],
+        "visual_purpose": "Balanced take: not a global-model rival; token gap real; numbers are company claims.",
+        "shot_type": "Recap tiles",
+        "motion": "Tiles slide in one per sentence",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G35-recap-board",
+          "G22-claim-stamp",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L44",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "9:45–10:00",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          63
+        ],
+        "narration": [
+          "तीन सवाल याद रखिए: LLM कब और किस licence पर आएगा? Independent tests क्या कहेंगे? और data और compute की जानकारी कब मिलेगी?"
+        ],
+        "claims": [
+          "C9",
+          "C13"
+        ],
+        "visual_purpose": "Three open questions to remember.",
+        "shot_type": "Question card",
+        "motion": "Each question highlights as spoken",
+        "on_screen_text": [
+          {
+            "at": "9:50",
+            "text": "खुले सवाल: Licence? Independent tests? Data & compute?"
+          }
+        ],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G12-question-card",
+          "G43-bg-loop"
+        ]
+      },
+      {
+        "scene_id": "L45",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "10:00–10:15",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          64,
+          65
+        ],
+        "narration": [
+          "अगली बार जब आप AI से हिंदी में बात करें, तो याद रखिए — हर शब्द के पीछे tokens का हिसाब चल रहा है।",
+          "Chariot-1 उस हिसाब को बदलने की एक कोशिश है। कितनी कामयाब — ये independent tests बताएँगे।"
+        ],
+        "claims": [],
+        "visual_purpose": "Return to everyday life and the hook graphic re-forming.",
+        "shot_type": "Stock B-roll then graphic",
+        "motion": "Stock 5 s, dissolve into G01 reverse (blocks re-forming)",
+        "on_screen_text": [],
+        "source_line": null,
+        "disclosure_label": "Stock footage (generic)",
+        "assets": [
+          "SV10-street-smartphone",
+          "G01-token-split"
+        ]
+      },
+      {
+        "scene_id": "L46",
+        "format": "long_16x9",
+        "aspect_ratio": "16:9",
+        "resolution": "1920x1080",
+        "time_range": "10:15–10:30",
+        "time_note": "approximate; final timing follows the recorded voice track",
+        "narration_vo_index": [
+          66
+        ],
+        "narration": [
+          "Comment में बताइए — आप AI से किस भाषा में सबसे ज़्यादा बात करते हैं? और ऐसे ही साफ़-सुथरे AI explainers के लिए channel subscribe कर लीजिए।"
+        ],
+        "claims": [],
+        "visual_purpose": "CTA and end screen.",
+        "shot_type": "End card",
+        "motion": "Button pulse once (no loop flashing)",
+        "on_screen_text": [
+          {
+            "at": "10:25",
+            "text": "Subscribe"
+          }
+        ],
+        "source_line": null,
+        "disclosure_label": null,
+        "assets": [
+          "G36-end-card"
+        ]
+      }
+    ]
+  },
+  "shorts": [
+    {
+      "short": 1,
+      "title": "हिंदी AI के लिए महँगी क्यों?",
+      "aspect_ratio": "9:16",
+      "resolution": "1080x1920",
+      "duration_s": 47,
+      "production_mode": "Cut from long-form voice where lines match, otherwise voiced fresh from script_shorts.md; all graphics re-laid out natively in 9:16 (no letterboxed 16:9).",
+      "scenes": [
+        {
+          "scene_id": "S1-01",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:00–0:05",
+          "narration": [
+            "क्या AI के लिए हिंदी, अंग्रेज़ी से \"महँगी\" है? बहुत से models में — हाँ। वजह है tokens।"
+          ],
+          "claims": [
+            "C25",
+            "C26",
+            "C27",
+            "C28"
+          ],
+          "visual_purpose": "Hook question with token blocks",
+          "script_visual_hint": "Hindi sentence splits into coloured blocks",
+          "shot_type": "Full-frame vertical graphic",
+          "motion": "Type-on then split",
+          "on_screen_text": [
+            {
+              "at": "0:00",
+              "text": "हिंदी = ज़्यादा tokens?"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": "Illustration — not a measurement",
+          "assets": [
+            "G01-token-split"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-02",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:05–0:12",
+          "narration": [
+            "AI text को टुकड़ों में पढ़ता है — इन्हें tokens कहते हैं।"
+          ],
+          "claims": [
+            "C24"
+          ],
+          "visual_purpose": "Define a token",
+          "script_visual_hint": "Word-splitting animation",
+          "shot_type": "Vertical graphic",
+          "motion": "Word splits into blocks",
+          "on_screen_text": [
+            {
+              "at": "0:05",
+              "text": "Token = text का टुकड़ा"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": "Illustration — not a measurement",
+          "assets": [
+            "G13-word-split"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-03",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:12–0:20",
+          "narration": [
+            "API का bill tokens पर बनता है, और OpenAI खुद मानता है कि कुछ भाषाओं में ज़्यादा tokens लगने से इस्तेमाल महँगा पड़ सकता है।"
+          ],
+          "claims": [
+            "C24"
+          ],
+          "visual_purpose": "Bill depends on tokens",
+          "script_visual_hint": "Rupee/meter graphic",
+          "shot_type": "Vertical graphic",
+          "motion": "Meter ticks per block",
+          "on_screen_text": [
+            {
+              "at": "0:12",
+              "text": "Bill = tokens"
+            }
+          ],
+          "source_line": "Source: OpenAI Help Center",
+          "disclosure_label": null,
+          "assets": [
+            "G41-bill-meter",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-04",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:20–0:30",
+          "narration": [
+            "Oxford के एक NeurIPS 2023 paper के मुताबिक, एक ही text अलग भाषाओं में 15 गुना तक ज़्यादा tokens ले सकता है — ये worst case है, हिंदी का figure नहीं।"
+          ],
+          "claims": [
+            "C25"
+          ],
+          "visual_purpose": "Up to 15x, worst case",
+          "script_visual_hint": "Bar chart",
+          "shot_type": "Vertical bar chart",
+          "motion": "Bar grows; amber tag",
+          "on_screen_text": [
+            {
+              "at": "0:20",
+              "text": "Up to 15x · worst case · Hindi figure नहीं"
+            }
+          ],
+          "source_line": "Source: Petrov et al., NeurIPS 2023",
+          "disclosure_label": null,
+          "assets": [
+            "G16-15x-bar"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-05",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:30–0:34",
+          "narration": [
+            "ज़्यादा tokens मतलब धीमा जवाब और कम memory।"
+          ],
+          "claims": [
+            "C25"
+          ],
+          "visual_purpose": "Slower, less context",
+          "script_visual_hint": "Hourglass icon",
+          "shot_type": "Vertical graphic",
+          "motion": "Hourglass flips; window fills",
+          "on_screen_text": [
+            {
+              "at": "0:30",
+              "text": "धीमा · कम context"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": "Illustration — not a measurement",
+          "assets": [
+            "G15-context-window"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-06",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:34–0:42",
+          "narration": [
+            "अच्छी खबर — 2024 की एक study में GPT-4o का tokenizer Indian languages पर GPT-4 से बेहतर निकला।"
+          ],
+          "claims": [
+            "C27"
+          ],
+          "visual_purpose": "Gap narrowed in some models",
+          "script_visual_hint": "Arrow trending down",
+          "shot_type": "Vertical graphic",
+          "motion": "Stack shrinks; arrow down",
+          "on_screen_text": [
+            {
+              "at": "0:34",
+              "text": "कुछ models में gap कम हुआ · Tamang & Bora, 2024"
+            }
+          ],
+          "source_line": "Source: Tamang & Bora, 2024",
+          "disclosure_label": "Illustration — not a measurement",
+          "assets": [
+            "G40-trend-down",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S1-07",
+          "format": "short_1_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:42–0:47",
+          "narration": [
+            "तो gap असली है, पर model पर depend करता है। आप AI से किस भाषा में बात करते हैं?"
+          ],
+          "claims": [
+            "C27"
+          ],
+          "visual_purpose": "CTA, return to blocks + sources strip (last 2 s)",
+          "script_visual_hint": "Return to blocks",
+          "shot_type": "Vertical graphic",
+          "motion": "Blocks re-form; sources strip fades in",
+          "on_screen_text": [
+            {
+              "at": "0:42",
+              "text": "Comment करें"
+            },
+            {
+              "at": "last 2 s",
+              "text": "Sources: OpenAI Help Center · Petrov et al. 2023 · Ahia et al. 2023 · Tamang & Bora 2024"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": "Illustration — not a measurement",
+          "assets": [
+            "G01-token-split",
+            "G36-end-card",
+            "G37-sources-card"
+          ],
+          "caption_burn_in": true
+        }
+      ]
+    },
+    {
+      "short": 2,
+      "title": "Chariot-1: official तौर पर क्या बताया गया",
+      "aspect_ratio": "9:16",
+      "resolution": "1080x1920",
+      "duration_s": 50,
+      "production_mode": "Cut from long-form voice where lines match, otherwise voiced fresh from script_shorts.md; all graphics re-laid out natively in 9:16 (no letterboxed 16:9).",
+      "scenes": [
+        {
+          "scene_id": "S2-01",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:00–0:04",
+          "narration": [
+            "भारत का नया AI model Chariot-1 — पचास सेकंड में, क्या announce हुआ और क्या अभी पता नहीं।"
+          ],
+          "claims": [],
+          "visual_purpose": "Title card",
+          "script_visual_hint": "Bold title card, navy/electric blue",
+          "shot_type": "Vertical title card",
+          "motion": "Underline sweep",
+          "on_screen_text": [
+            {
+              "at": "0:00",
+              "text": "Chariot-1: क्या announce हुआ?"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": null,
+          "assets": [
+            "G38-title-card-short",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S2-02",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:04–0:11",
+          "narration": [
+            "26 November 2026 को PIB ने बताया कि Chariot-1 foundation models नई दिल्ली के भारत मंडपम में launch हुए।"
+          ],
+          "claims": [
+            "C1"
+          ],
+          "visual_purpose": "PIB announcement, place context",
+          "script_visual_hint": "Stock: New Delhi skyline",
+          "shot_type": "Vertical stock B-roll + lower card",
+          "motion": "Slow aerial drift",
+          "on_screen_text": [
+            {
+              "at": "0:04",
+              "text": "PIB release · 26 Nov 2026"
+            }
+          ],
+          "source_line": "Source: PIB",
+          "disclosure_label": "Representative stock footage — not the launch event",
+          "assets": [
+            "SV02P-delhi-skyline-portrait"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S2-03",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:11–0:16",
+          "narration": [
+            "बनाने वाली company है Noida की Chariot Artificial Intelligence।"
+          ],
+          "claims": [
+            "C2",
+            "C14"
+          ],
+          "visual_purpose": "Who built it",
+          "script_visual_hint": "Map pin",
+          "shot_type": "Vertical schematic map",
+          "motion": "Pin drops",
+          "on_screen_text": [
+            {
+              "at": "0:11",
+              "text": "Chariot Artificial Intelligence · Noida"
+            }
+          ],
+          "source_line": "Source: PIB",
+          "disclosure_label": "Schematic map",
+          "assets": [
+            "G04-map-pin"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S2-04",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:16–0:25",
+          "narration": [
+            "PIB के मुताबिक इसमें एक LLM है — करीब 11 billion parameters, पर हर token पर लगभग 4 billion active — और तीन sizes, phone से data centre तक।"
+          ],
+          "claims": [
+            "C3"
+          ],
+          "visual_purpose": "LLM sizes per PIB",
+          "script_visual_hint": "Model-size ladder",
+          "shot_type": "Vertical ladder + MoE squares",
+          "motion": "Ladder builds; 4 of 11 light",
+          "on_screen_text": [
+            {
+              "at": "0:16",
+              "text": "PIB के मुताबिक: ~11B · ~4B active · 3 sizes"
+            }
+          ],
+          "source_line": "Source: PIB",
+          "disclosure_label": "Illustrative diagram",
+          "assets": [
+            "G06-size-ladder",
+            "G05-moe-active"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S2-05",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:25–0:33",
+          "narration": [
+            "और एक text-to-speech model — PIB के मुताबिक English के साथ 10 Indian languages; company की website 11 बताती है।"
+          ],
+          "claims": [
+            "C4"
+          ],
+          "visual_purpose": "TTS languages attributed 10 vs 11",
+          "script_visual_hint": "Language chips",
+          "shot_type": "Vertical chip grid",
+          "motion": "Chips pop; header toggles",
+          "on_screen_text": [
+            {
+              "at": "0:25",
+              "text": "TTS: 10 (PIB) · 11 (company site)"
+            }
+          ],
+          "source_line": "Source: PIB · Chariot website",
+          "disclosure_label": null,
+          "assets": [
+            "G07-language-chips"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S2-06",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:33–0:43",
+          "narration": [
+            "क्या पता नहीं? हमारी research के समय तक, यानी दिसंबर 2026 की शुरुआत तक, हमें LLM के weights, API या licence की जानकारी नहीं मिली। Training data और GPUs भी नहीं बताए गए।"
+          ],
+          "claims": [
+            "C9",
+            "C13"
+          ],
+          "visual_purpose": "What is unknown",
+          "script_visual_hint": "Checklist with question marks",
+          "shot_type": "Vertical checklist",
+          "motion": "Question marks pop",
+          "on_screen_text": [
+            {
+              "at": "0:33",
+              "text": "LLM weights/API/licence: नहीं मिले (research: दिसंबर 2026 की शुरुआत)",
+              "note": "Script cell also says: replace with the live re-check date before recording"
+            }
+          ],
+          "source_line": "Source: Hugging Face (chariot-ai)",
+          "disclosure_label": null,
+          "assets": [
+            "G27-scorecard"
+          ],
+          "caption_burn_in": true,
+          "flags": [
+            "PRODUCTION HOLD: live dated re-check of huggingface.co/chariot-ai and chariot.in/news before recording; update VO + text if changed"
+          ]
+        },
+        {
+          "scene_id": "S2-07",
+          "format": "short_2_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:43–0:50",
+          "narration": [
+            "Hype नहीं, sources। पूरा explainer channel पर।"
+          ],
+          "claims": [],
+          "visual_purpose": "Close + sources strip (last 2 s)",
+          "script_visual_hint": "End card",
+          "shot_type": "Vertical end card",
+          "motion": "Fade",
+          "on_screen_text": [
+            {
+              "at": "0:43",
+              "text": "Full video: channel पर"
+            },
+            {
+              "at": "last 2 s",
+              "text": "Sources: PIB release (26 Nov 2026) · Inc42 · Hugging Face (chariot-ai)"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": null,
+          "assets": [
+            "G36-end-card",
+            "G37-sources-card"
+          ],
+          "caption_burn_in": true
+        }
+      ]
+    },
+    {
+      "short": 3,
+      "title": "भ ભ ଭ భ — एक ही आवाज़?",
+      "aspect_ratio": "9:16",
+      "resolution": "1080x1920",
+      "duration_s": 50,
+      "production_mode": "Cut from long-form voice where lines match, otherwise voiced fresh from script_shorts.md; all graphics re-laid out natively in 9:16 (no letterboxed 16:9).",
+      "scenes": [
+        {
+          "scene_id": "S3-01",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:00–0:05",
+          "narration": [
+            "भ, ભ, ଭ, భ — चार scripts, एक ही आवाज़।"
+          ],
+          "claims": [
+            "C6"
+          ],
+          "visual_purpose": "Four letters, one sound",
+          "script_visual_hint": "Four letters side by side",
+          "shot_type": "Vertical typographic 2x2",
+          "motion": "Letters fade in",
+          "on_screen_text": [
+            {
+              "at": "0:00",
+              "text": "भ ભ ଭ భ",
+              "note": "Script cell also says: (large)"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": null,
+          "assets": [
+            "G20-bha-letters",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-02",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:05–0:15",
+          "narration": [
+            "इसी idea पर Chariot का IndicShift tokenizer बना है। Company के मुताबिक ये tokens बनाने से पहले अक्षरों को साझा \"atoms\" पर map करता है — और ये reversible है।"
+          ],
+          "claims": [
+            "C6"
+          ],
+          "visual_purpose": "Shared atoms, reversible",
+          "script_visual_hint": "Letters morph into one atom and back",
+          "shot_type": "Vertical diagram",
+          "motion": "Merge and split back",
+          "on_screen_text": [
+            {
+              "at": "0:05",
+              "text": "IndicShift: साझा atoms"
+            }
+          ],
+          "source_line": "Source: Chariot (company claim)",
+          "disclosure_label": "Illustrative diagram",
+          "assets": [
+            "G21-atom-morph"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-03",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:15–0:24",
+          "narration": [
+            "PIB release में company का दावा है कि ये OpenAI के GPT tokenizer से ढाई गुना तक कम tokens लेता है।"
+          ],
+          "claims": [
+            "C6"
+          ],
+          "visual_purpose": "Company claim 2.5x",
+          "script_visual_hint": "Red \"company claim\" stamp",
+          "shot_type": "Vertical claim card",
+          "motion": "Stamp slams in",
+          "on_screen_text": [
+            {
+              "at": "0:15",
+              "text": "COMPANY CLAIM: up to 2.5x fewer tokens"
+            }
+          ],
+          "source_line": "Source: PIB release (company claim)",
+          "disclosure_label": null,
+          "assets": [
+            "G22-claim-stamp",
+            "G12-question-card",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-04",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:24–0:30",
+          "narration": [
+            "पर ये company के अपने tests हैं; independent जाँच हमें नहीं मिली।"
+          ],
+          "claims": [
+            "C6"
+          ],
+          "visual_purpose": "No independent test found",
+          "script_visual_hint": "Magnifying glass",
+          "shot_type": "Vertical graphic",
+          "motion": "Magnifier scans, finds nothing",
+          "on_screen_text": [
+            {
+              "at": "0:24",
+              "text": "Independent test: नहीं मिला"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": null,
+          "assets": [
+            "G39-magnifier",
+            "G43-bg-loop"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-05",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:30–0:38",
+          "narration": [
+            "Company के मुताबिक, उसके अपने छोटे test models में, एक technical पैमाने पर, सुधार करीब 1 से 5 percent रहा।"
+          ],
+          "claims": [
+            "C6"
+          ],
+          "visual_purpose": "Small claimed gain",
+          "script_visual_hint": "Small bar",
+          "shot_type": "Vertical small bar",
+          "motion": "Range bar draws; stamp on",
+          "on_screen_text": [
+            {
+              "at": "0:30",
+              "text": "COMPANY: ~1–5% सुधार vs Gemma 4 / Sarvam-105B tokenizers (bits-per-byte, 1B test models)"
+            }
+          ],
+          "source_line": "Source: Chariot (company claim)",
+          "disclosure_label": null,
+          "assets": [
+            "G25-bpb-small-bar",
+            "G22-claim-stamp"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-06",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:38–0:44",
+          "narration": [
+            "पक्की बात — IndicShift Apache 2.0 licence के साथ open source है।"
+          ],
+          "claims": [
+            "C7"
+          ],
+          "visual_purpose": "Confirmed: open source",
+          "script_visual_hint": "Recreated text card (no screenshot)",
+          "shot_type": "Vertical recreated text card",
+          "motion": "Card fades up",
+          "on_screen_text": [
+            {
+              "at": "0:38",
+              "text": "Open source · Apache 2.0"
+            }
+          ],
+          "source_line": "Source: GitHub Chariot-AI/indic-shift",
+          "disclosure_label": null,
+          "assets": [
+            "G24-opensource-card"
+          ],
+          "caption_burn_in": true
+        },
+        {
+          "scene_id": "S3-07",
+          "format": "short_3_9x16",
+          "aspect_ratio": "9:16",
+          "resolution": "1080x1920",
+          "time_range": "0:44–0:50",
+          "narration": [
+            "याद रखिए — कम tokens, सस्ता और तेज़ हो सकता है; पर अपने-आप ज़्यादा समझदार नहीं।"
+          ],
+          "claims": [],
+          "visual_purpose": "Fewer tokens != smarter; return to letters + sources strip (last 2 s)",
+          "script_visual_hint": "Return to four letters",
+          "shot_type": "Vertical typographic",
+          "motion": "Letters return",
+          "on_screen_text": [
+            {
+              "at": "0:44",
+              "text": "कम tokens ≠ अपने-आप समझदार model"
+            },
+            {
+              "at": "last 2 s",
+              "text": "Sources: PIB release (26 Nov 2026) · Chariot blog (company claims) · GitHub Chariot-AI/indic-shift"
+            }
+          ],
+          "source_line": null,
+          "disclosure_label": null,
+          "assets": [
+            "G20-bha-letters",
+            "G37-sources-card"
+          ],
+          "caption_burn_in": true
+        }
+      ]
+    }
+  ]
+}

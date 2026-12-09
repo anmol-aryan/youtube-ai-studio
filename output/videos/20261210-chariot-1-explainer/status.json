@@ -1,0 +1,54 @@
+{
+  "video_id": "20261210-chariot-1-explainer",
+  "stage": "ASSET_CREATION",
+  "history": [
+    {
+      "stage": "IDEA",
+      "result": "complete",
+      "at": "2026-12-10T02:32:00+05:30",
+      "report": "../../ideas/20261210-idea-research/reports/IDEA_topic-strategist.json"
+    },
+    {
+      "stage": "RESEARCH",
+      "result": "complete",
+      "at": "2026-12-10T02:45:00+05:30",
+      "report": "reports/RESEARCH_trend-researcher.json",
+      "note": "Main Brain fixed C17->C18 cross-reference in C2"
+    },
+    {
+      "stage": "SCRIPT",
+      "result": "complete",
+      "at": "2026-12-10T02:55:00+05:30",
+      "report": "reports/SCRIPT_scriptwriter.json"
+    },
+    {
+      "stage": "FACT_CHECK",
+      "result": "needs_revision",
+      "at": "2026-12-10T03:05:00+05:30",
+      "report": "reports/FACT_CHECK_fact-checker.json"
+    },
+    {
+      "stage": "FACT_CHECK",
+      "result": "complete",
+      "at": "2026-12-10T03:25:00+05:30",
+      "report": "reports/FACT_CHECK_fact-checker.json",
+      "note": "Passed round 3; Main Brain applied Sarvam->Sarvam-105B on-screen fix"
+    },
+    {
+      "stage": "PRE_PRODUCTION",
+      "result": "complete",
+      "at": "2026-12-10T03:45:00+05:30",
+      "report": "reports/PRE_PRODUCTION_*.json"
+    }
+  ],
+  "blockers": [
+    "Before recording: live dated re-check of huggingface.co/chariot-ai and chariot.in/news (not reachable from cloud)",
+    "edge-tts not installed",
+    "Noto fonts not installed",
+    "Pexels/Pixabay API keys not set"
+  ],
+  "revision_counts": {
+    "FACT_CHECK": 3,
+    "QC": 0
+  }
+}
