@@ -36,3 +36,6 @@ output/**/music/
 
 # Claude Code local settings
 .claude/settings.local.json
+
+# Local static ffmpeg/ffprobe from setup_mac.sh
+bin/
